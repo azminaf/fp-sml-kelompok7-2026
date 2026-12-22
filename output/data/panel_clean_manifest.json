@@ -1,0 +1,32 @@
+{
+  "primary_variant": "masked",
+  "panels": {
+    "masked": {
+      "file": "panel_clean_2008_2025.parquet",
+      "md5": "4ae0b88c234065b2e3715f1a48b25815"
+    },
+    "as_is": {
+      "file": "panel_clean_2008_2025_asis.parquet",
+      "md5": "394d28e5eee303132cbfb4102cf30c5c"
+    }
+  },
+  "rows": 98625,
+  "predictors": [
+    "tm",
+    "tn",
+    "tx",
+    "rg",
+    "dh",
+    "rr",
+    "etpp",
+    "um",
+    "un",
+    "v",
+    "vx"
+  ],
+  "info_set_lag": {
+    "tx": 1,
+    "rr": 1,
+    "etpp": 0
+  }
+}

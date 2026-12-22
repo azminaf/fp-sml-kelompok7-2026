@@ -1,0 +1,238 @@
+{
+  "s1m_calc": {
+    "trials": [
+      {
+        "trial": 0,
+        "rmse": 1.8857057683104765,
+        "seconds": 25.7,
+        "n_estimators": 400,
+        "learning_rate": 0.1,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "subsample": 0.9,
+        "colsample_bytree": 0.5,
+        "reg_lambda": 0.0,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 1,
+        "rmse": 2.053976607321885,
+        "seconds": 42.2,
+        "n_estimators": 400,
+        "learning_rate": 0.1,
+        "num_leaves": 63,
+        "min_child_samples": 20,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 1.0,
+        "transform": "level"
+      },
+      {
+        "trial": 2,
+        "rmse": 1.8595235292166168,
+        "seconds": 17.3,
+        "n_estimators": 200,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "min_child_samples": 50,
+        "subsample": 0.7,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 1.0,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 3,
+        "rmse": 2.032451919630013,
+        "seconds": 21.3,
+        "n_estimators": 200,
+        "learning_rate": 0.05,
+        "num_leaves": 63,
+        "min_child_samples": 20,
+        "subsample": 0.9,
+        "colsample_bytree": 0.5,
+        "reg_lambda": 1.0,
+        "transform": "level"
+      },
+      {
+        "trial": 4,
+        "rmse": 1.8840600561887317,
+        "seconds": 30.1,
+        "n_estimators": 400,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "min_child_samples": 100,
+        "subsample": 0.7,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 1.0,
+        "transform": "anomaly"
+      },
+      {
+        "trial": 5,
+        "rmse": 1.8941926882681686,
+        "seconds": 44.3,
+        "n_estimators": 400,
+        "learning_rate": 0.05,
+        "num_leaves": 63,
+        "min_child_samples": 100,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 5.0,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 6,
+        "rmse": 1.874353348150038,
+        "seconds": 32.1,
+        "n_estimators": 800,
+        "learning_rate": 0.1,
+        "num_leaves": 15,
+        "min_child_samples": 20,
+        "subsample": 0.9,
+        "colsample_bytree": 0.5,
+        "reg_lambda": 5.0,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 7,
+        "rmse": 1.8580994423345072,
+        "seconds": 12.5,
+        "n_estimators": 200,
+        "learning_rate": 0.05,
+        "num_leaves": 15,
+        "min_child_samples": 50,
+        "subsample": 0.9,
+        "colsample_bytree": 0.5,
+        "reg_lambda": 5.0,
+        "transform": "anomaly"
+      }
+    ],
+    "best": {
+      "n_estimators": 200,
+      "learning_rate": 0.05,
+      "num_leaves": 15,
+      "min_child_samples": 50,
+      "subsample": 0.9,
+      "colsample_bytree": 0.5,
+      "reg_lambda": 5.0,
+      "transform": "anomaly"
+    }
+  },
+  "s5m": {
+    "trials": [
+      {
+        "trial": 0,
+        "rmse": 0.9795266672362346,
+        "seconds": 22.1,
+        "n_estimators": 400,
+        "learning_rate": 0.1,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "subsample": 0.9,
+        "colsample_bytree": 0.5,
+        "reg_lambda": 0.0,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 1,
+        "rmse": 1.1795239346387987,
+        "seconds": 39.7,
+        "n_estimators": 400,
+        "learning_rate": 0.1,
+        "num_leaves": 63,
+        "min_child_samples": 20,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 1.0,
+        "transform": "level"
+      },
+      {
+        "trial": 2,
+        "rmse": 0.9610931611057265,
+        "seconds": 20.4,
+        "n_estimators": 200,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "min_child_samples": 50,
+        "subsample": 0.7,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 1.0,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 3,
+        "rmse": 1.1626129012764177,
+        "seconds": 18.4,
+        "n_estimators": 200,
+        "learning_rate": 0.05,
+        "num_leaves": 63,
+        "min_child_samples": 20,
+        "subsample": 0.9,
+        "colsample_bytree": 0.5,
+        "reg_lambda": 1.0,
+        "transform": "level"
+      },
+      {
+        "trial": 4,
+        "rmse": 1.0113796058135238,
+        "seconds": 30.3,
+        "n_estimators": 400,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "min_child_samples": 100,
+        "subsample": 0.7,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 1.0,
+        "transform": "anomaly"
+      },
+      {
+        "trial": 5,
+        "rmse": 0.9946465247163935,
+        "seconds": 44.0,
+        "n_estimators": 400,
+        "learning_rate": 0.05,
+        "num_leaves": 63,
+        "min_child_samples": 100,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 5.0,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 6,
+        "rmse": 0.9939529453278964,
+        "seconds": 32.7,
+        "n_estimators": 800,
+        "learning_rate": 0.1,
+        "num_leaves": 15,
+        "min_child_samples": 20,
+        "subsample": 0.9,
+        "colsample_bytree": 0.5,
+        "reg_lambda": 5.0,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 7,
+        "rmse": 1.0161466465389175,
+        "seconds": 11.6,
+        "n_estimators": 200,
+        "learning_rate": 0.05,
+        "num_leaves": 15,
+        "min_child_samples": 50,
+        "subsample": 0.9,
+        "colsample_bytree": 0.5,
+        "reg_lambda": 5.0,
+        "transform": "anomaly"
+      }
+    ],
+    "best": {
+      "n_estimators": 200,
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_child_samples": 50,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "transform": "anomaly_persistence"
+    }
+  }
+}

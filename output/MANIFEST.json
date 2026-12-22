@@ -1,0 +1,678 @@
+{
+  "study": "Spatio-Temporal Daily Soil Temperature Forecasting Across French Climatic Regimes",
+  "dataset": {
+    "doi": "10.57745/BQ0BWB",
+    "version": 4,
+    "raw_files_md5_verified": true
+  },
+  "seed": 42,
+  "window": [
+    "2008-01-01",
+    "2025-12-31"
+  ],
+  "periods": {
+    "IS_initial_2008_2017": [
+      "2008-01-01",
+      "2017-12-31"
+    ],
+    "IS_cv_2018_2022": [
+      "2018-01-01",
+      "2022-12-31"
+    ],
+    "IS_all_2008_2022": [
+      "2008-01-01",
+      "2022-12-31"
+    ],
+    "OOS_2023_2025": [
+      "2023-01-01",
+      "2025-12-31"
+    ],
+    "FULL_2008_2025": [
+      "2008-01-01",
+      "2025-12-31"
+    ]
+  },
+  "cv_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "horizons": [
+    1,
+    7,
+    14
+  ],
+  "stations": {
+    "29179002": {
+      "name": "Ploudaniel",
+      "zone": "Oceanic",
+      "role": "Train"
+    },
+    "33550003": {
+      "name": "Villenave-d'Ornon",
+      "zone": "Oceanic",
+      "role": "Train"
+    },
+    "40272002": {
+      "name": "Saint-Martin-de-Hinx",
+      "zone": "Oceanic",
+      "role": "Hold-out"
+    },
+    "78646005": {
+      "name": "Versailles",
+      "zone": "Altered Oceanic",
+      "role": "Train"
+    },
+    "46084002": {
+      "name": "Creysse",
+      "zone": "Altered Oceanic",
+      "role": "Train"
+    },
+    "86139002": {
+      "name": "Lusignan",
+      "zone": "Altered Oceanic",
+      "role": "Hold-out"
+    },
+    "54113002": {
+      "name": "Champenoux",
+      "zone": "Semi-Continental",
+      "role": "Train"
+    },
+    "68028003": {
+      "name": "Bergheim",
+      "zone": "Semi-Continental",
+      "role": "Train"
+    },
+    "21106002": {
+      "name": "Breteni\u00e8re",
+      "zone": "Semi-Continental",
+      "role": "Hold-out"
+    },
+    "63189002": {
+      "name": "Laqueuille",
+      "zone": "Mountain",
+      "role": "Train"
+    },
+    "63345002": {
+      "name": "Saint-Gen\u00e8s-Champanelle",
+      "zone": "Mountain",
+      "role": "Train"
+    },
+    "12232002": {
+      "name": "Saint-Jean-et-Saint-Paul",
+      "zone": "Mountain",
+      "role": "Hold-out"
+    },
+    "66002002": {
+      "name": "Al\u00e9nya",
+      "zone": "Mediterranean",
+      "role": "Train"
+    },
+    "13103002": {
+      "name": "Salon-de-Provence",
+      "zone": "Mediterranean",
+      "role": "Train"
+    },
+    "34237001": {
+      "name": "Roujan",
+      "zone": "Mediterranean",
+      "role": "Hold-out"
+    }
+  },
+  "spatial_folds": {
+    "1": [
+      29179002,
+      78646005
+    ],
+    "2": [
+      46084002,
+      54113002
+    ],
+    "3": [
+      68028003,
+      63345002
+    ],
+    "4": [
+      63189002,
+      13103002
+    ],
+    "5": [
+      66002002,
+      33550003
+    ]
+  },
+  "qc": {
+    "primary_variant": "masked",
+    "predictors": [
+      "tm",
+      "tn",
+      "tx",
+      "rg",
+      "dh",
+      "rr",
+      "etpp",
+      "um",
+      "un",
+      "v",
+      "vx"
+    ],
+    "info_set_lag": {
+      "tx": 1,
+      "rr": 1,
+      "etpp": 0
+    },
+    "depth_consistency": {
+      "k": 4.0,
+      "min_run_days": 180,
+      "window_days": 30
+    }
+  },
+  "features": {
+    "dynamic": 87,
+    "static": [
+      "latitude",
+      "longitude",
+      "elevation_m",
+      "zone_code"
+    ]
+  },
+  "tuning": {
+    "n_trials": null,
+    "tune_horizon": null,
+    "selected_configurations": {
+      "catboost_global": {
+        "s1m_calc": {
+          "iterations": 200,
+          "learning_rate": 0.05,
+          "depth": 4,
+          "l2_leaf_reg": 3.0,
+          "subsample": 0.7,
+          "transform": "anomaly_persistence"
+        },
+        "s5m": {
+          "iterations": 200,
+          "learning_rate": 0.05,
+          "depth": 4,
+          "l2_leaf_reg": 3.0,
+          "subsample": 0.7,
+          "transform": "anomaly_persistence"
+        }
+      },
+      "lightgbm_global": {
+        "s1m_calc": {
+          "n_estimators": 200,
+          "learning_rate": 0.05,
+          "num_leaves": 15,
+          "min_child_samples": 50,
+          "subsample": 0.9,
+          "colsample_bytree": 0.5,
+          "reg_lambda": 5.0,
+          "transform": "anomaly"
+        },
+        "s5m": {
+          "n_estimators": 200,
+          "learning_rate": 0.05,
+          "num_leaves": 31,
+          "min_child_samples": 50,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 1.0,
+          "transform": "anomaly_persistence"
+        }
+      },
+      "lightgbm_local": {
+        "s1m_calc": {
+          "n_estimators": 200,
+          "learning_rate": 0.05,
+          "num_leaves": 31,
+          "min_child_samples": 100,
+          "subsample": 0.9,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 5.0,
+          "transform": "anomaly_persistence"
+        },
+        "s5m": {
+          "n_estimators": 200,
+          "learning_rate": 0.05,
+          "num_leaves": 31,
+          "min_child_samples": 100,
+          "subsample": 0.9,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 5.0,
+          "transform": "anomaly_persistence"
+        }
+      }
+    }
+  },
+  "chronos": null,
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "statsmodels": "0.15.0",
+    "lightgbm": "4.6.0",
+    "shap": "0.54.1",
+    "matplotlib": "3.10.0",
+    "geopandas": "1.2.1",
+    "pyarrow": "23.0.1",
+    "openpyxl": "3.1.5",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1"
+  },
+  "artifacts": [
+    {
+      "path": "output/data/feature_manifest.json",
+      "bytes": 2016,
+      "md5": "08c3b09455380e6417b42d5fe94a7479"
+    },
+    {
+      "path": "output/data/features_origin_as_is.parquet",
+      "bytes": 17691921,
+      "md5": "680ce98fc2b39792bcd97515c2615927"
+    },
+    {
+      "path": "output/data/features_origin_masked.parquet",
+      "bytes": 17589881,
+      "md5": "3f9f8617d45d2207bc870c6e434c9b8e"
+    },
+    {
+      "path": "output/data/panel_clean_2008_2025.parquet",
+      "bytes": 1783040,
+      "md5": "4ae0b88c234065b2e3715f1a48b25815"
+    },
+    {
+      "path": "output/data/panel_clean_2008_2025_asis.parquet",
+      "bytes": 1785887,
+      "md5": "394d28e5eee303132cbfb4102cf30c5c"
+    },
+    {
+      "path": "output/data/panel_clean_manifest.json",
+      "bytes": 506,
+      "md5": "8f3644ec5e139f39054c2693f0c1e776"
+    },
+    {
+      "path": "output/data/predictions_ch5_baselines.parquet",
+      "bytes": 12006505,
+      "md5": "d75aae007e57508efeef948c42057120"
+    },
+    {
+      "path": "output/data/predictions_ch5_ch6.parquet",
+      "bytes": 20337439,
+      "md5": "0a4b4344f170d60a700064b1c22d7a40"
+    },
+    {
+      "path": "output/data/split_spec.json",
+      "bytes": 1054,
+      "md5": "4c3993b77c99207564183cdf7b8559a2"
+    },
+    {
+      "path": "output/data/split_table_2008_2025.parquet",
+      "bytes": 1007567,
+      "md5": "b4793a17346a30206e1e12272dc46d34"
+    },
+    {
+      "path": "output/data/test_CatBoost_global_masked.parquet",
+      "bytes": 1186379,
+      "md5": "fdba0dece2dfdf9105338fe14c395eb8"
+    },
+    {
+      "path": "output/data/test_Chronos-2_covariates.parquet",
+      "bytes": 790659,
+      "md5": "d1e4ab99ccbcf7bb17e0ed9a09ea0336"
+    },
+    {
+      "path": "output/data/test_Chronos-2_univariate.parquet",
+      "bytes": 790635,
+      "md5": "408056645c51ca89474397b07321ba46"
+    },
+    {
+      "path": "output/data/test_LightGBM_global_as_is.parquet",
+      "bytes": 1186366,
+      "md5": "718e0c216cc5763778b83df21e4a934f"
+    },
+    {
+      "path": "output/data/test_LightGBM_global_masked.parquet",
+      "bytes": 1186379,
+      "md5": "c80bc14eacf8174f84c7f71b309b090c"
+    },
+    {
+      "path": "output/data/test_LightGBM_global_no_static_masked.parquet",
+      "bytes": 1186522,
+      "md5": "194e2c88086392880520907fd6f5c721"
+    },
+    {
+      "path": "output/data/test_LightGBM_local_masked.parquet",
+      "bytes": 1186366,
+      "md5": "ef3392f69a1ad7ef4b8d9de48c2cd472"
+    },
+    {
+      "path": "output/data/tuning_catboost_global.json",
+      "bytes": 4714,
+      "md5": "ec4061f1d5ccc43b6b123d439a4ebe10"
+    },
+    {
+      "path": "output/data/tuning_lightgbm_global.json",
+      "bytes": 6002,
+      "md5": "52319685a4ade8d53da67c9ad0b83025"
+    },
+    {
+      "path": "output/data/tuning_lightgbm_local.json",
+      "bytes": 6038,
+      "md5": "aef4ba99720a088b61c417296292d5f6"
+    },
+    {
+      "path": "output/data/validation_CatBoost_global.parquet",
+      "bytes": 267268,
+      "md5": "2bf15ddb695934d8b139fbb6c7a268a1"
+    },
+    {
+      "path": "output/data/validation_LightGBM_global.parquet",
+      "bytes": 267268,
+      "md5": "bc25644fb5e6af4e68bb7db9322a75f9"
+    },
+    {
+      "path": "output/data/validation_LightGBM_local.parquet",
+      "bytes": 1278087,
+      "md5": "f02fc330b250307ac38b934873cdef75"
+    },
+    {
+      "path": "output/tables/all_tables_manuscript.xlsx",
+      "bytes": 170421,
+      "md5": "27f373546be38d5e9ffa54b05faf8fb5"
+    },
+    {
+      "path": "output/tables/exploration/range_stats_29179002.csv",
+      "bytes": 764,
+      "md5": "ee577a0b9724191b12df342e52b34e6a"
+    },
+    {
+      "path": "output/tables/exploration/screening_2007-2024.csv",
+      "bytes": 1155,
+      "md5": "d79c61ebf3c92706c2ecead54b4e233b"
+    },
+    {
+      "path": "output/tables/exploration/screening_2008-2025.csv",
+      "bytes": 1130,
+      "md5": "1040efcb99945db35f09ee4b31647c87"
+    },
+    {
+      "path": "output/tables/table10_results_at_a_glance.csv",
+      "bytes": 1815,
+      "md5": "4d41f96ca7f15b767de3756434e67fa3"
+    },
+    {
+      "path": "output/tables/table1_station_metadata.csv",
+      "bytes": 1648,
+      "md5": "55315c49925243737322bd45778bd484"
+    },
+    {
+      "path": "output/tables/table2_rmse_with_ci.csv",
+      "bytes": 2922,
+      "md5": "80e968c133649257fe7a1ddf7ce933d9"
+    },
+    {
+      "path": "output/tables/table2_variable_accounting.csv",
+      "bytes": 4641,
+      "md5": "4cfbf7b6b07d638395df6d8b6eb1561b"
+    },
+    {
+      "path": "output/tables/table3_annual_cycle_by_depth.csv",
+      "bytes": 811,
+      "md5": "a2f2f958b5336b008795e854c5467c03"
+    },
+    {
+      "path": "output/tables/table4_temporal_folds.csv",
+      "bytes": 1442,
+      "md5": "1887082e240b6a81f36aed9a6445f414"
+    },
+    {
+      "path": "output/tables/table5_spatial_design.csv",
+      "bytes": 946,
+      "md5": "10a19b0b409e591e3783002e761c34a1"
+    },
+    {
+      "path": "output/tables/table6_test_accuracy.csv",
+      "bytes": 13959,
+      "md5": "3848ca12e1c0b822393d24519ac5eca7"
+    },
+    {
+      "path": "output/tables/table7_friedman_nemenyi_ranks.csv",
+      "bytes": 949,
+      "md5": "606a253e8c00021463064a8c6a35b241"
+    },
+    {
+      "path": "output/tables/table8_shap_group_shares.csv",
+      "bytes": 4799,
+      "md5": "1b6d3238e179acce35fcb3df25617f8a"
+    },
+    {
+      "path": "output/tables/table9_ablations.csv",
+      "bytes": 7079,
+      "md5": "4e10f8ca48b0ecdf98248b87e31828f5"
+    },
+    {
+      "path": "output/tables/tableS1_qc_audit_2008_2025.xlsx",
+      "bytes": 68657,
+      "md5": "f639c7bc9ae09e79e9f00f763064241f"
+    },
+    {
+      "path": "output/tables/tableS3_feature_registry.csv",
+      "bytes": 1703,
+      "md5": "16118b00b0959cde324b0a0f962a8f4e"
+    },
+    {
+      "path": "output/tables/tableS4_sanity_checks.csv",
+      "bytes": 253,
+      "md5": "29f30c247b0dc863268e32f22527cd0e"
+    },
+    {
+      "path": "output/tables/tableS5_dhr_ar_orders.csv",
+      "bytes": 961,
+      "md5": "453cd40cd3ea7ca7f12adc7762aa5e4b"
+    },
+    {
+      "path": "output/tables/tableS6_test_accuracy_by_station.csv",
+      "bytes": 130224,
+      "md5": "02deef09a74363d1d5309409dea45ca8"
+    },
+    {
+      "path": "output/tables/tableS7_dm_hln_by_station.csv",
+      "bytes": 70911,
+      "md5": "6ceffd2976cf39faeae475bfb59e1980"
+    },
+    {
+      "path": "output/tables/tableS8_rmse_bootstrap_ci.csv",
+      "bytes": 21261,
+      "md5": "e4db97134b82968a7f36266de5bca1b4"
+    },
+    {
+      "path": "output/figures/exploration/window_comparison_longest_gap_s5m.png",
+      "bytes": 103948,
+      "md5": "83b89df6fabf59619c80f9d66c16a845"
+    },
+    {
+      "path": "output/figures/fig1_inrae_15_stations_stratified_climate_map.png",
+      "bytes": 1244498,
+      "md5": "6b074b968748740e147f0d85341bcf24"
+    },
+    {
+      "path": "output/figures/fig1_station_map.pdf",
+      "bytes": 1035118,
+      "md5": "74a9ce0d185237b4a6b0c0b4b5bcfa01"
+    },
+    {
+      "path": "output/figures/fig1_station_map.png",
+      "bytes": 322423,
+      "md5": "df538cfb66ff74f1922cca16268a3e83"
+    },
+    {
+      "path": "output/figures/fig2_split_design.pdf",
+      "bytes": 21737,
+      "md5": "83c984f2cce8e6aac72d83e493f04d1f"
+    },
+    {
+      "path": "output/figures/fig2_split_design.png",
+      "bytes": 150821,
+      "md5": "865ed328a3f7db1f5a889df416a54fb6"
+    },
+    {
+      "path": "output/figures/fig3_seasonal_cycle_by_zone.pdf",
+      "bytes": 27514,
+      "md5": "7055e91800ba200193b92cff0f7927e1"
+    },
+    {
+      "path": "output/figures/fig3_seasonal_cycle_by_zone.png",
+      "bytes": 242424,
+      "md5": "791e62e1c785aaed4dad7096f025f961"
+    },
+    {
+      "path": "output/figures/fig4_test_rmse_by_horizon.pdf",
+      "bytes": 31009,
+      "md5": "e2eb6a722e64ed13265380d886d314d0"
+    },
+    {
+      "path": "output/figures/fig4_test_rmse_by_horizon.png",
+      "bytes": 378460,
+      "md5": "d1d2c06ffff6f2b377335679f30d5d05"
+    },
+    {
+      "path": "output/figures/fig5_station_skill_heatmap.pdf",
+      "bytes": 31749,
+      "md5": "704700d6bda2206d6dfbb5da757245da"
+    },
+    {
+      "path": "output/figures/fig5_station_skill_heatmap.png",
+      "bytes": 368163,
+      "md5": "a92c6b5c98a84345d00f1f45dfd310d8"
+    },
+    {
+      "path": "output/figures/fig6_critical_difference.pdf",
+      "bytes": 17764,
+      "md5": "fcd66ffc880ab1dadde589c38a5d2974"
+    },
+    {
+      "path": "output/figures/fig6_critical_difference.png",
+      "bytes": 271550,
+      "md5": "8c53ee46423697cecddfd7b828b89e18"
+    },
+    {
+      "path": "output/figures/fig7_shap_groups_by_depth.pdf",
+      "bytes": 18818,
+      "md5": "fdb1cb50b18df29aadc9b84685438e56"
+    },
+    {
+      "path": "output/figures/fig7_shap_groups_by_depth.png",
+      "bytes": 133794,
+      "md5": "9d6fd0d42c17d1674cfc8811e327e42f"
+    },
+    {
+      "path": "output/figures/figS1_annual_completeness_heatmap.png",
+      "bytes": 243522,
+      "md5": "d0e399ba9fce02f6f34062eab79587b8"
+    },
+    {
+      "path": "output/figures/figS2_extreme_timing_histograms.png",
+      "bytes": 55802,
+      "md5": "41dec3ef61a99464a58b462a4a2eabf3"
+    },
+    {
+      "path": "output/figures/figS3_depth_coupling_and_persistence.png",
+      "bytes": 412089,
+      "md5": "ad912eb3e547562c26d18c13fd684107"
+    },
+    {
+      "path": "output/figures/figS5_depth_consistency_masking.png",
+      "bytes": 628686,
+      "md5": "f2ad6d2646bd4e741803f559e9cedc79"
+    },
+    {
+      "path": "output/figures/figS6_baseline_validation_rmse.png",
+      "bytes": 190678,
+      "md5": "162cf17f0398771fbef9f09d4c521dc7"
+    },
+    {
+      "path": "output/figures/figS7_shap_beeswarm_s1m_calc_h7.png",
+      "bytes": 332459,
+      "md5": "5fb3afd14bb05e330dd1f025852665e1"
+    },
+    {
+      "path": "output/figures/figS7_shap_beeswarm_s5m_h7.png",
+      "bytes": 323455,
+      "md5": "6aa444474e850d6a341bc861695acc37"
+    },
+    {
+      "path": "output/figures/fig_pipeline_overview.pdf",
+      "bytes": 30327,
+      "md5": "d0f34c89192e176f91f5065e4b6c1a8e"
+    },
+    {
+      "path": "output/figures/fig_pipeline_overview.png",
+      "bytes": 362975,
+      "md5": "6ddd2b77a94596f070a76e80c7ac2469"
+    },
+    {
+      "path": "output/models/CatBoost_global_masked_s1m_calc_h1.cbm",
+      "bytes": 77344,
+      "md5": "c2f77b76a58bbf6d33bcd4c7d1873bc2"
+    },
+    {
+      "path": "output/models/CatBoost_global_masked_s1m_calc_h14.cbm",
+      "bytes": 78288,
+      "md5": "98cd469b7349871176d5ea69c7f1c080"
+    },
+    {
+      "path": "output/models/CatBoost_global_masked_s1m_calc_h7.cbm",
+      "bytes": 77868,
+      "md5": "7df4c205e1cd4609e96a57e28d86d29e"
+    },
+    {
+      "path": "output/models/CatBoost_global_masked_s5m_h1.cbm",
+      "bytes": 78148,
+      "md5": "39af43de26b81ea5f92cc7409c7622a2"
+    },
+    {
+      "path": "output/models/CatBoost_global_masked_s5m_h14.cbm",
+      "bytes": 77504,
+      "md5": "0d8470bdceea31c84d91a23618f3befc"
+    },
+    {
+      "path": "output/models/CatBoost_global_masked_s5m_h7.cbm",
+      "bytes": 77440,
+      "md5": "d28e966a8b56c84c892ed718909d2ff6"
+    },
+    {
+      "path": "output/models/LightGBM_global_masked_s1m_calc_h1.txt",
+      "bytes": 316749,
+      "md5": "9784f01794137510ae1797daf2c45cf7"
+    },
+    {
+      "path": "output/models/LightGBM_global_masked_s1m_calc_h14.txt",
+      "bytes": 311014,
+      "md5": "e3b56f8e05e67e48a8b614834a20147a"
+    },
+    {
+      "path": "output/models/LightGBM_global_masked_s1m_calc_h7.txt",
+      "bytes": 311784,
+      "md5": "e60d35ababcd5328a89405d68c7e1cdc"
+    },
+    {
+      "path": "output/models/LightGBM_global_masked_s5m_h1.txt",
+      "bytes": 612810,
+      "md5": "a335ea61c0645e560c6897c2ec8b685b"
+    },
+    {
+      "path": "output/models/LightGBM_global_masked_s5m_h14.txt",
+      "bytes": 596588,
+      "md5": "edca919c092176d8d8dc7ee51cf90c33"
+    },
+    {
+      "path": "output/models/LightGBM_global_masked_s5m_h7.txt",
+      "bytes": 599962,
+      "md5": "1174a149a8f2d8d56d01a629ef7c55c7"
+    }
+  ]
+}

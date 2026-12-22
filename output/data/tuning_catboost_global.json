@@ -1,0 +1,202 @@
+{
+  "s1m_calc": {
+    "trials": [
+      {
+        "trial": 0,
+        "rmse": 1.9032857147384565,
+        "seconds": 233.1,
+        "iterations": 800,
+        "learning_rate": 0.05,
+        "depth": 8,
+        "l2_leaf_reg": 1.0,
+        "subsample": 0.9,
+        "transform": "anomaly"
+      },
+      {
+        "trial": 1,
+        "rmse": 1.8557655149297336,
+        "seconds": 17.7,
+        "iterations": 200,
+        "learning_rate": 0.1,
+        "depth": 6,
+        "l2_leaf_reg": 1.0,
+        "subsample": 0.9,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 2,
+        "rmse": 1.8307674791951416,
+        "seconds": 14.0,
+        "iterations": 200,
+        "learning_rate": 0.05,
+        "depth": 4,
+        "l2_leaf_reg": 3.0,
+        "subsample": 0.7,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 3,
+        "rmse": 1.9041274216310082,
+        "seconds": 121.6,
+        "iterations": 800,
+        "learning_rate": 0.1,
+        "depth": 6,
+        "l2_leaf_reg": 10.0,
+        "subsample": 0.7,
+        "transform": "anomaly"
+      },
+      {
+        "trial": 4,
+        "rmse": 1.888155752196878,
+        "seconds": 45.4,
+        "iterations": 400,
+        "learning_rate": 0.1,
+        "depth": 8,
+        "l2_leaf_reg": 10.0,
+        "subsample": 0.9,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 5,
+        "rmse": 1.846168888098015,
+        "seconds": 31.0,
+        "iterations": 400,
+        "learning_rate": 0.05,
+        "depth": 6,
+        "l2_leaf_reg": 10.0,
+        "subsample": 0.7,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 6,
+        "rmse": 2.296251901695306,
+        "seconds": 44.2,
+        "iterations": 400,
+        "learning_rate": 0.1,
+        "depth": 8,
+        "l2_leaf_reg": 1.0,
+        "subsample": 0.9,
+        "transform": "level"
+      },
+      {
+        "trial": 7,
+        "rmse": 1.9179313381330492,
+        "seconds": 121.9,
+        "iterations": 800,
+        "learning_rate": 0.1,
+        "depth": 6,
+        "l2_leaf_reg": 1.0,
+        "subsample": 0.9,
+        "transform": "anomaly"
+      }
+    ],
+    "best": {
+      "iterations": 200,
+      "learning_rate": 0.05,
+      "depth": 4,
+      "l2_leaf_reg": 3.0,
+      "subsample": 0.7,
+      "transform": "anomaly_persistence"
+    }
+  },
+  "s5m": {
+    "trials": [
+      {
+        "trial": 0,
+        "rmse": 1.0357188754437605,
+        "seconds": 230.9,
+        "iterations": 800,
+        "learning_rate": 0.05,
+        "depth": 8,
+        "l2_leaf_reg": 1.0,
+        "subsample": 0.9,
+        "transform": "anomaly"
+      },
+      {
+        "trial": 1,
+        "rmse": 0.9719428738383429,
+        "seconds": 17.3,
+        "iterations": 200,
+        "learning_rate": 0.1,
+        "depth": 6,
+        "l2_leaf_reg": 1.0,
+        "subsample": 0.9,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 2,
+        "rmse": 0.9477490621059975,
+        "seconds": 13.7,
+        "iterations": 200,
+        "learning_rate": 0.05,
+        "depth": 4,
+        "l2_leaf_reg": 3.0,
+        "subsample": 0.7,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 3,
+        "rmse": 1.022048211598387,
+        "seconds": 122.2,
+        "iterations": 800,
+        "learning_rate": 0.1,
+        "depth": 6,
+        "l2_leaf_reg": 10.0,
+        "subsample": 0.7,
+        "transform": "anomaly"
+      },
+      {
+        "trial": 4,
+        "rmse": 0.9778791657387842,
+        "seconds": 45.4,
+        "iterations": 400,
+        "learning_rate": 0.1,
+        "depth": 8,
+        "l2_leaf_reg": 10.0,
+        "subsample": 0.9,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 5,
+        "rmse": 0.9574312386473205,
+        "seconds": 31.0,
+        "iterations": 400,
+        "learning_rate": 0.05,
+        "depth": 6,
+        "l2_leaf_reg": 10.0,
+        "subsample": 0.7,
+        "transform": "anomaly_persistence"
+      },
+      {
+        "trial": 6,
+        "rmse": 1.505891243848448,
+        "seconds": 44.8,
+        "iterations": 400,
+        "learning_rate": 0.1,
+        "depth": 8,
+        "l2_leaf_reg": 1.0,
+        "subsample": 0.9,
+        "transform": "level"
+      },
+      {
+        "trial": 7,
+        "rmse": 1.0378475083467882,
+        "seconds": 120.0,
+        "iterations": 800,
+        "learning_rate": 0.1,
+        "depth": 6,
+        "l2_leaf_reg": 1.0,
+        "subsample": 0.9,
+        "transform": "anomaly"
+      }
+    ],
+    "best": {
+      "iterations": 200,
+      "learning_rate": 0.05,
+      "depth": 4,
+      "l2_leaf_reg": 3.0,
+      "subsample": 0.7,
+      "transform": "anomaly_persistence"
+    }
+  }
+}

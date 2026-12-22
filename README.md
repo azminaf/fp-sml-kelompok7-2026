@@ -3,7 +3,7 @@
 Final project, Statistical Machine Learning, Department of Statistics, Institut Teknologi Sepuluh Nopember (ITS) Surabaya.
 Group 7. Supervisor: Novri Suhermi, S.Si., M.Sc.
 
-**Authors:** Evriza Ramadhan Maulana, Fahriezal Azmi Shidqi Abdillah, Athallah Rafi Nurdiyanto, Akbar Kurnia Habibi,
+**Authors:** Evriza Ramadhan Maulana, Fahriezal Azmi Shidqii Abdillah, Athallah Rafi Nurdiyanto, Akbar Kurnia Habibi,
 Donni Sondang Siagian Pardosi, Luthfi Adiyatma.
 
 ## What this repository contains

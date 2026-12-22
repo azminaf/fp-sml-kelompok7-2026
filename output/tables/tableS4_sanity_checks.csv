@@ -1,0 +1,5 @@
+target,horizon,RMSE_station_mean,RMSE_climatology,RMSE_persistence,RMSE_real_labels,RMSE_shuffled_labels
+s1m_calc,1,7.3,2.35,0.794,0.714,7.516
+s1m_calc,14,7.297,2.35,2.931,2.388,7.482
+s5m,1,6.0,1.718,0.281,0.343,6.044
+s5m,14,5.998,1.718,1.937,1.39,6.23

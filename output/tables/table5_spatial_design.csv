@@ -1,0 +1,16 @@
+design,station,zone,nearest_training_station,distance_km
+Tuning fold 1,Ploudaniel,Oceanic,Villenave-d'Ornon,502.4
+Tuning fold 1,Versailles,Altered Oceanic,Champenoux,311.5
+Tuning fold 2,Creysse,Altered Oceanic,Laqueuille,121.9
+Tuning fold 2,Champenoux,Semi-Continental,Bergheim,95.0
+Tuning fold 3,Bergheim,Semi-Continental,Champenoux,95.0
+Tuning fold 3,Saint-Genès-Champanelle,Mountain,Laqueuille,23.4
+Tuning fold 4,Laqueuille,Mountain,Saint-Genès-Champanelle,23.4
+Tuning fold 4,Salon-de-Provence,Mediterranean,Alénya,198.6
+Tuning fold 5,Alénya,Mediterranean,Salon-de-Provence,198.6
+Tuning fold 5,Villenave-d'Ornon,Oceanic,Creysse,172.5
+Final hold-out,Saint-Martin-de-Hinx,Oceanic,Villenave-d'Ornon,147.3
+Final hold-out,Lusignan,Altered Oceanic,Villenave-d'Ornon,188.9
+Final hold-out,Bretenière,Semi-Continental,Champenoux,191.6
+Final hold-out,Saint-Jean-et-Saint-Paul,Mountain,Alénya,142.9
+Final hold-out,Roujan,Mediterranean,Alénya,99.1

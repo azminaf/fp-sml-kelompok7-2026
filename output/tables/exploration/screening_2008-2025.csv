@@ -1,0 +1,16 @@
+station,zone,role,s1m_calc_pct,s5m_pct,worst_predictor,worst_predictor_pct,max_gap_s1m_calc,max_gap_s5m,status
+Saint-Jean-et-Saint-Paul,Mountain,Hold-out,99.4,99.4,vx,98.5,15,16,Eligible
+Salon-de-Provence,Mediterranean,Train,97.2,97.3,dh,97.4,152,152,Eligible with notes
+Bretenière,Semi-Continental,Hold-out,99.4,98.1,dh,96.0,23,81,Eligible with notes
+Roujan,Mediterranean,Hold-out,99.9,99.9,rr,99.2,2,2,Eligible
+Champenoux,Semi-Continental,Train,99.2,99.4,dh,95.8,14,6,Eligible
+Laqueuille,Mountain,Train,98.3,99.3,dh,96.7,26,27,Eligible
+Saint-Genès-Champanelle,Mountain,Train,100.0,100.0,etpp,99.6,1,1,Eligible
+Alénya,Mediterranean,Train,99.5,99.6,etpp,99.4,12,12,Eligible
+Bergheim,Semi-Continental,Train,100.0,99.9,rr,99.3,1,7,Eligible
+Ploudaniel,Oceanic,Train,100.0,99.1,etpp,99.7,1,52,Eligible
+Villenave-d'Ornon,Oceanic,Train,100.0,100.0,dh,99.6,2,1,Eligible
+Saint-Martin-de-Hinx,Oceanic,Hold-out,99.2,99.5,tm,99.9,9,27,Eligible
+Creysse,Altered Oceanic,Train,99.8,99.8,etpp,99.7,6,7,Eligible
+Versailles,Altered Oceanic,Train,99.8,99.6,etpp,99.5,9,9,Eligible
+Lusignan,Altered Oceanic,Hold-out,99.9,99.9,vx,99.0,3,2,Eligible

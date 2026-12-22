@@ -1,0 +1,541 @@
+target,horizon,station_id,model,reference,DM_HLN,p,p_holm,verdict,group
+s1m_calc,1,12232002,LightGBM (local),DHR (local),-2.799822415232405,0.00520293845255591,0.09597173295403683,n.s.,Spatial hold-out
+s1m_calc,1,12232002,LightGBM (global),DHR (local),-5.673962450902094,1.7851824213919078e-08,7.319247927706822e-07,better,Spatial hold-out
+s1m_calc,1,12232002,CatBoost (global),DHR (local),-7.61140344399515,5.831661222185702e-14,2.682564162205423e-12,better,Spatial hold-out
+s1m_calc,1,12232002,Chronos-2 (univariate),DHR (local),3.9751672832146467,7.493917130883726e-05,0.0027727493384269784,worse,Spatial hold-out
+s1m_calc,1,12232002,Chronos-2 (covariates),DHR (local),3.2670664138065666,0.0011204110209867334,0.02913068654565507,worse,Spatial hold-out
+s1m_calc,1,12232002,Chronos-2 (covariates),LightGBM (global),6.039434184986005,2.115713818132215e-09,9.097569417968525e-08,worse,Spatial hold-out
+s1m_calc,1,13103002,LightGBM (local),DHR (local),-7.993551521317188,3.4217276032003106e-15,1.608211973504146e-13,better,Temporal (known stations)
+s1m_calc,1,13103002,LightGBM (global),DHR (local),-8.46854594325423,8.240447822575907e-17,4.120223911287953e-15,better,Temporal (known stations)
+s1m_calc,1,13103002,CatBoost (global),DHR (local),-10.059347920941013,8.563321658673758e-23,5.566159078137943e-21,better,Temporal (known stations)
+s1m_calc,1,13103002,Chronos-2 (univariate),DHR (local),4.819823731909487,1.6474108654434017e-06,6.589643461773607e-05,worse,Temporal (known stations)
+s1m_calc,1,13103002,Chronos-2 (covariates),DHR (local),3.4255712136471383,0.0006371319173766994,0.018476825603924284,worse,Temporal (known stations)
+s1m_calc,1,13103002,Chronos-2 (covariates),LightGBM (global),9.261757887763979,1.093561149069979e-19,6.233298549698881e-18,worse,Temporal (known stations)
+s1m_calc,1,21106002,LightGBM (local),DHR (local),-12.17543640683457,4.479117984157784e-32,3.807250286534116e-30,better,Spatial hold-out
+s1m_calc,1,21106002,LightGBM (global),DHR (local),-12.21250209365541,3.0007102517597425e-32,2.5806108165133787e-30,better,Spatial hold-out
+s1m_calc,1,21106002,CatBoost (global),DHR (local),-13.703454243045941,1.4526138164361264e-39,1.2928262966281524e-37,better,Spatial hold-out
+s1m_calc,1,21106002,Chronos-2 (univariate),DHR (local),3.7120380852076242,0.00021594355281821977,0.0069101936901830325,worse,Spatial hold-out
+s1m_calc,1,21106002,Chronos-2 (covariates),DHR (local),2.80943679768817,0.005051143839686149,0.09597173295403683,n.s.,Spatial hold-out
+s1m_calc,1,21106002,Chronos-2 (covariates),LightGBM (global),12.055297067417802,1.6305800690376915e-31,1.369687257991661e-29,worse,Spatial hold-out
+s1m_calc,1,29179002,LightGBM (local),DHR (local),-10.261687548740348,1.1861950279975856e-23,8.184745693183341e-22,better,Temporal (known stations)
+s1m_calc,1,29179002,LightGBM (global),DHR (local),-12.762435469731523,7.082801830348235e-35,6.162037592402964e-33,better,Temporal (known stations)
+s1m_calc,1,29179002,CatBoost (global),DHR (local),-13.186420347190104,5.853585866072686e-37,5.151155562143964e-35,better,Temporal (known stations)
+s1m_calc,1,29179002,Chronos-2 (univariate),DHR (local),3.8937872425293456,0.00010466105428745818,0.003663136900061036,worse,Temporal (known stations)
+s1m_calc,1,29179002,Chronos-2 (covariates),DHR (local),1.3970187345729375,0.16269097296588694,1.0,n.s.,Temporal (known stations)
+s1m_calc,1,29179002,Chronos-2 (covariates),LightGBM (global),10.884168494660289,2.8711175803855733e-26,2.1246270094853244e-24,worse,Temporal (known stations)
+s1m_calc,1,33550003,LightGBM (local),DHR (local),-10.861216334378906,3.603147996088952e-26,2.630298037144935e-24,better,Temporal (known stations)
+s1m_calc,1,33550003,LightGBM (global),DHR (local),-10.674920311990018,2.24461705406893e-25,1.5936781083889402e-23,better,Temporal (known stations)
+s1m_calc,1,33550003,CatBoost (global),DHR (local),-12.044614801265533,1.8282460752477274e-31,1.5174442424556138e-29,better,Temporal (known stations)
+s1m_calc,1,33550003,Chronos-2 (univariate),DHR (local),3.14454128111246,0.001708252665805447,0.04099806397933073,worse,Temporal (known stations)
+s1m_calc,1,33550003,Chronos-2 (covariates),DHR (local),1.6842512177919968,0.0924181169631584,0.8317630526684255,n.s.,Temporal (known stations)
+s1m_calc,1,33550003,Chronos-2 (covariates),LightGBM (global),9.329414506545795,5.718371277106307e-20,3.316655340721658e-18,worse,Temporal (known stations)
+s1m_calc,1,34237001,LightGBM (local),DHR (local),-10.757934663420329,1.0191990565208736e-25,7.33823320695029e-24,better,Spatial hold-out
+s1m_calc,1,34237001,LightGBM (global),DHR (local),-2.683228406778674,0.007402323028620968,0.11843716845793549,n.s.,Spatial hold-out
+s1m_calc,1,34237001,CatBoost (global),DHR (local),-10.387169583548406,3.67539235419476e-24,2.572774647936332e-22,better,Spatial hold-out
+s1m_calc,1,34237001,Chronos-2 (univariate),DHR (local),3.0511581397484955,0.0023349462165908027,0.05136881676499766,n.s.,Spatial hold-out
+s1m_calc,1,34237001,Chronos-2 (covariates),DHR (local),3.230374837472228,0.0012733750423277997,0.031834376058194995,worse,Spatial hold-out
+s1m_calc,1,34237001,Chronos-2 (covariates),LightGBM (global),3.8337387397203804,0.0001334606789126282,0.004404202404116731,worse,Spatial hold-out
+s1m_calc,1,40272002,LightGBM (local),DHR (local),-8.540682372600259,4.433094367119418e-17,2.2672503473087725e-15,better,Spatial hold-out
+s1m_calc,1,40272002,LightGBM (global),DHR (local),-3.892789766819637,0.00010511457022111823,0.003663136900061036,better,Spatial hold-out
+s1m_calc,1,40272002,CatBoost (global),DHR (local),-6.821543103526111,1.4903995203705456e-11,6.557757889630401e-10,better,Spatial hold-out
+s1m_calc,1,40272002,Chronos-2 (univariate),DHR (local),2.4483033433050876,0.01450985576243003,0.17133326774841162,n.s.,Spatial hold-out
+s1m_calc,1,40272002,Chronos-2 (covariates),DHR (local),0.7449085314108065,0.45648759454234444,1.0,n.s.,Spatial hold-out
+s1m_calc,1,40272002,Chronos-2 (covariates),LightGBM (global),3.90290003807914,0.00010087575743427279,0.0036315272676338203,worse,Spatial hold-out
+s1m_calc,1,46084002,LightGBM (local),DHR (local),-10.975801600784962,1.1835552816060752e-26,8.99502014020617e-25,better,Temporal (known stations)
+s1m_calc,1,46084002,LightGBM (global),DHR (local),-10.013071898564075,1.2354461139223295e-22,7.906855129102909e-21,better,Temporal (known stations)
+s1m_calc,1,46084002,CatBoost (global),DHR (local),-11.947982969376408,5.302135888855813e-31,4.2947300699732083e-29,better,Temporal (known stations)
+s1m_calc,1,46084002,Chronos-2 (univariate),DHR (local),3.5347402329165987,0.0004253637555196572,0.012760912665589716,worse,Temporal (known stations)
+s1m_calc,1,46084002,Chronos-2 (covariates),DHR (local),2.6287587844900164,0.008690696284007078,0.1264376332879005,n.s.,Temporal (known stations)
+s1m_calc,1,46084002,Chronos-2 (covariates),LightGBM (global),10.149325675948578,3.47591984505791e-23,2.294107097738221e-21,worse,Temporal (known stations)
+s1m_calc,1,54113002,LightGBM (local),DHR (local),-9.951827977756379,2.15844637008751e-22,1.3598212131551313e-20,better,Temporal (known stations)
+s1m_calc,1,54113002,LightGBM (global),DHR (local),-11.085063103903668,3.9248999812234245e-27,3.022172985542037e-25,better,Temporal (known stations)
+s1m_calc,1,54113002,CatBoost (global),DHR (local),-13.750443186933806,8.613279502510947e-40,7.751951552259852e-38,better,Temporal (known stations)
+s1m_calc,1,54113002,Chronos-2 (univariate),DHR (local),2.8910747636296876,0.003915454461494489,0.07830908922988977,n.s.,Temporal (known stations)
+s1m_calc,1,54113002,Chronos-2 (covariates),DHR (local),1.6744573008894932,0.09432762677577572,0.8317630526684255,n.s.,Temporal (known stations)
+s1m_calc,1,54113002,Chronos-2 (covariates),LightGBM (global),10.231764223731714,1.5896356021356153e-23,1.0809522094522185e-21,worse,Temporal (known stations)
+s1m_calc,1,63189002,LightGBM (local),DHR (local),-10.888058837674032,2.7625931762487547e-26,2.071944882186566e-24,better,Temporal (known stations)
+s1m_calc,1,63189002,LightGBM (global),DHR (local),-1.9428132060177763,0.05229478872153948,0.5229478872153949,n.s.,Temporal (known stations)
+s1m_calc,1,63189002,CatBoost (global),DHR (local),-3.6791479257615607,0.00024539668935422273,0.007607297369980904,better,Temporal (known stations)
+s1m_calc,1,63189002,Chronos-2 (univariate),DHR (local),2.6391609908288953,0.0084291755525267,0.1264376332879005,n.s.,Temporal (known stations)
+s1m_calc,1,63189002,Chronos-2 (covariates),DHR (local),-1.0103816125308787,0.3125357024120551,1.0,n.s.,Temporal (known stations)
+s1m_calc,1,63189002,Chronos-2 (covariates),LightGBM (global),1.2075505443543602,0.227480950594219,1.0,n.s.,Temporal (known stations)
+s1m_calc,1,63345002,LightGBM (local),DHR (local),-9.535682101438447,9.272977203775642e-21,5.471056550227629e-19,better,Temporal (known stations)
+s1m_calc,1,63345002,LightGBM (global),DHR (local),-8.713541031195817,1.0716878013432348e-17,5.679945347119145e-16,better,Temporal (known stations)
+s1m_calc,1,63345002,CatBoost (global),DHR (local),-8.272484838596913,3.7745907730390386e-16,1.8118035710587384e-14,better,Temporal (known stations)
+s1m_calc,1,63345002,Chronos-2 (univariate),DHR (local),2.917945075637172,0.0035954576429549885,0.07550461050205476,n.s.,Temporal (known stations)
+s1m_calc,1,63345002,Chronos-2 (covariates),DHR (local),-0.7278418402188569,0.4668660098791927,1.0,n.s.,Temporal (known stations)
+s1m_calc,1,63345002,Chronos-2 (covariates),LightGBM (global),7.054241258060751,3.0712638695597e-12,1.382068741301865e-10,worse,Temporal (known stations)
+s1m_calc,1,66002002,LightGBM (local),DHR (local),-8.847047974790172,3.5871296614064496e-18,1.9370500171594827e-16,better,Temporal (known stations)
+s1m_calc,1,66002002,LightGBM (global),DHR (local),-3.3584356960512403,0.0008111318333845281,0.022526015628166234,better,Temporal (known stations)
+s1m_calc,1,66002002,CatBoost (global),DHR (local),-9.134923907973704,3.1343266374588646e-19,1.755222916976964e-17,better,Temporal (known stations)
+s1m_calc,1,66002002,Chronos-2 (univariate),DHR (local),-0.48546590130073103,0.6274440872925465,1.0,n.s.,Temporal (known stations)
+s1m_calc,1,66002002,Chronos-2 (covariates),DHR (local),0.13522535171365863,0.8924588314160815,1.0,n.s.,Temporal (known stations)
+s1m_calc,1,66002002,Chronos-2 (covariates),LightGBM (global),2.485302843910085,0.013094177866150176,0.1702243122599523,n.s.,Temporal (known stations)
+s1m_calc,1,68028003,LightGBM (local),DHR (local),-9.820772605858556,7.16023756018552e-22,4.367744911713167e-20,better,Temporal (known stations)
+s1m_calc,1,68028003,LightGBM (global),DHR (local),-9.909692948363539,3.174242105978839e-22,1.96803010570688e-20,better,Temporal (known stations)
+s1m_calc,1,68028003,CatBoost (global),DHR (local),-11.976331196933936,3.8488259833036054e-31,3.1560373063089567e-29,better,Temporal (known stations)
+s1m_calc,1,68028003,Chronos-2 (univariate),DHR (local),4.3276340432692395,1.6455394824563005e-05,0.0006253050033333942,worse,Temporal (known stations)
+s1m_calc,1,68028003,Chronos-2 (covariates),DHR (local),3.360657986378833,0.0008045005581487941,0.022526015628166234,worse,Temporal (known stations)
+s1m_calc,1,68028003,Chronos-2 (covariates),LightGBM (global),10.173009525165599,2.756073963992167e-23,1.846569555874752e-21,worse,Temporal (known stations)
+s1m_calc,1,78646005,LightGBM (local),DHR (local),-11.149665198812242,2.019618813911447e-27,1.5753026748509287e-25,better,Temporal (known stations)
+s1m_calc,1,78646005,LightGBM (global),DHR (local),-8.337617853312695,2.2529665790494157e-16,1.1039536237342138e-14,better,Temporal (known stations)
+s1m_calc,1,78646005,CatBoost (global),DHR (local),-11.770516752066618,3.3550422176197765e-30,2.684033774095821e-28,better,Temporal (known stations)
+s1m_calc,1,78646005,Chronos-2 (univariate),DHR (local),-2.736489850394687,0.006310314620426437,0.10727534854724943,n.s.,Temporal (known stations)
+s1m_calc,1,78646005,Chronos-2 (covariates),DHR (local),-6.013356546740543,2.4731168596752596e-09,1.038709081063609e-07,better,Temporal (known stations)
+s1m_calc,1,78646005,Chronos-2 (covariates),LightGBM (global),3.1368952705282735,0.0017530202146506474,0.04099806397933073,worse,Temporal (known stations)
+s1m_calc,1,86139002,LightGBM (local),DHR (local),-11.202935101842847,1.1785726890728744e-27,9.310724243675708e-26,better,Spatial hold-out
+s1m_calc,1,86139002,LightGBM (global),DHR (local),-8.862061118432528,3.1182346241786563e-18,1.715029043298261e-16,better,Spatial hold-out
+s1m_calc,1,86139002,CatBoost (global),DHR (local),-9.641860282367292,3.5889789789070425e-21,2.1533873873442256e-19,better,Spatial hold-out
+s1m_calc,1,86139002,Chronos-2 (univariate),DHR (local),4.469141294758352,8.66951564056387e-06,0.00033811110998199095,worse,Spatial hold-out
+s1m_calc,1,86139002,Chronos-2 (covariates),DHR (local),2.4541216195436664,0.014277772312367636,0.17133326774841162,n.s.,Spatial hold-out
+s1m_calc,1,86139002,Chronos-2 (covariates),LightGBM (global),8.542081111532088,4.3600968217476396e-17,2.2672503473087725e-15,worse,Spatial hold-out
+s1m_calc,7,12232002,LightGBM (local),DHR (local),1.5569339542130924,0.11977512560648758,1.0,n.s.,Spatial hold-out
+s1m_calc,7,12232002,LightGBM (global),DHR (local),-1.8086316896868488,0.07078245052541363,1.0,n.s.,Spatial hold-out
+s1m_calc,7,12232002,CatBoost (global),DHR (local),-1.2268428359101442,0.22014538733691727,1.0,n.s.,Spatial hold-out
+s1m_calc,7,12232002,Chronos-2 (univariate),DHR (local),0.7514477621521103,0.45254469750122484,1.0,n.s.,Spatial hold-out
+s1m_calc,7,12232002,Chronos-2 (covariates),DHR (local),1.467186661719726,0.1426124290198852,1.0,n.s.,Spatial hold-out
+s1m_calc,7,12232002,Chronos-2 (covariates),LightGBM (global),2.423349818057969,0.015539390389492517,1.0,n.s.,Spatial hold-out
+s1m_calc,7,13103002,LightGBM (local),DHR (local),0.6353869389038762,0.5253145268665291,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,13103002,LightGBM (global),DHR (local),-1.2358576954291833,0.2167878746299115,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,13103002,CatBoost (global),DHR (local),-1.6889247058864383,0.0915307625797691,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,13103002,Chronos-2 (univariate),DHR (local),1.7174313614157235,0.0861952494029223,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,13103002,Chronos-2 (covariates),DHR (local),1.742917968943996,0.08164067802604054,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,13103002,Chronos-2 (covariates),LightGBM (global),2.1337964268392846,0.0330906737813525,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,21106002,LightGBM (local),DHR (local),0.8907597309613299,0.37325375511636594,1.0,n.s.,Spatial hold-out
+s1m_calc,7,21106002,LightGBM (global),DHR (local),-0.6602541270687663,0.5092296228408236,1.0,n.s.,Spatial hold-out
+s1m_calc,7,21106002,CatBoost (global),DHR (local),-0.9796621899521917,0.3274692861410644,1.0,n.s.,Spatial hold-out
+s1m_calc,7,21106002,Chronos-2 (univariate),DHR (local),0.0761763782930171,0.9392926906571848,1.0,n.s.,Spatial hold-out
+s1m_calc,7,21106002,Chronos-2 (covariates),DHR (local),1.218766674963586,0.2231952613168899,1.0,n.s.,Spatial hold-out
+s1m_calc,7,21106002,Chronos-2 (covariates),LightGBM (global),1.8103104315365404,0.07052168083845567,1.0,n.s.,Spatial hold-out
+s1m_calc,7,29179002,LightGBM (local),DHR (local),-0.10097205147356286,0.9195911309952349,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,29179002,LightGBM (global),DHR (local),-1.754095786359715,0.07969381658997159,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,29179002,CatBoost (global),DHR (local),-2.5131153599117413,0.012109739662378495,0.9566694333279011,n.s.,Temporal (known stations)
+s1m_calc,7,29179002,Chronos-2 (univariate),DHR (local),-0.8028912346893053,0.4222118346745114,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,29179002,Chronos-2 (covariates),DHR (local),-0.2576046065526804,0.7967604759505793,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,29179002,Chronos-2 (covariates),LightGBM (global),0.45710735516691403,0.6476845531282689,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,33550003,LightGBM (local),DHR (local),0.8601216991956054,0.3899102354483309,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,33550003,LightGBM (global),DHR (local),-2.0924903232204284,0.03662444645363893,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,33550003,CatBoost (global),DHR (local),-1.5673365591018067,0.11732496321292767,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,33550003,Chronos-2 (univariate),DHR (local),-0.2341023276580724,0.8149493003304624,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,33550003,Chronos-2 (covariates),DHR (local),0.9365465686604721,0.34919835150379686,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,33550003,Chronos-2 (covariates),LightGBM (global),1.6483334801538028,0.09957112337664008,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,34237001,LightGBM (local),DHR (local),0.784292407808038,0.4330397433053401,1.0,n.s.,Spatial hold-out
+s1m_calc,7,34237001,LightGBM (global),DHR (local),-1.4192978913750043,0.15609940289826746,1.0,n.s.,Spatial hold-out
+s1m_calc,7,34237001,CatBoost (global),DHR (local),0.716116198226701,0.4740736968948731,1.0,n.s.,Spatial hold-out
+s1m_calc,7,34237001,Chronos-2 (univariate),DHR (local),0.793709572684618,0.4275380710038973,1.0,n.s.,Spatial hold-out
+s1m_calc,7,34237001,Chronos-2 (covariates),DHR (local),0.18031493289123623,0.8569390048562486,1.0,n.s.,Spatial hold-out
+s1m_calc,7,34237001,Chronos-2 (covariates),LightGBM (global),0.7185382704797874,0.4725801610924222,1.0,n.s.,Spatial hold-out
+s1m_calc,7,40272002,LightGBM (local),DHR (local),0.7690142019833287,0.44205147548571,1.0,n.s.,Spatial hold-out
+s1m_calc,7,40272002,LightGBM (global),DHR (local),0.7638581196126139,0.4451171065058732,1.0,n.s.,Spatial hold-out
+s1m_calc,7,40272002,CatBoost (global),DHR (local),1.3945522375030128,0.16343505243246337,1.0,n.s.,Spatial hold-out
+s1m_calc,7,40272002,Chronos-2 (univariate),DHR (local),-0.23945733425998697,0.8107959952109711,1.0,n.s.,Spatial hold-out
+s1m_calc,7,40272002,Chronos-2 (covariates),DHR (local),-0.05216064592563703,0.9584102475370917,1.0,n.s.,Spatial hold-out
+s1m_calc,7,40272002,Chronos-2 (covariates),LightGBM (global),-0.44699889857527586,0.6549646576318902,1.0,n.s.,Spatial hold-out
+s1m_calc,7,46084002,LightGBM (local),DHR (local),1.4730672799710403,0.14102346092830256,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,46084002,LightGBM (global),DHR (local),-3.1976868305872967,0.0014254791498306844,0.12116572773560817,n.s.,Temporal (known stations)
+s1m_calc,7,46084002,CatBoost (global),DHR (local),-3.2713061393756653,0.0011042819932885605,0.0949682514228162,n.s.,Temporal (known stations)
+s1m_calc,7,46084002,Chronos-2 (univariate),DHR (local),-0.609935568274995,0.5420324409305961,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,46084002,Chronos-2 (covariates),DHR (local),-0.06712974097213845,0.9464908079635876,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,46084002,Chronos-2 (covariates),LightGBM (global),1.544301829115271,0.12280736804187874,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,54113002,LightGBM (local),DHR (local),1.418096388419327,0.15644897147738393,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,54113002,LightGBM (global),DHR (local),-2.76449362192466,0.005797433261116512,0.4695920941504375,n.s.,Temporal (known stations)
+s1m_calc,7,54113002,CatBoost (global),DHR (local),-2.8577900805554517,0.004347327778973746,0.3619722391947488,n.s.,Temporal (known stations)
+s1m_calc,7,54113002,Chronos-2 (univariate),DHR (local),-1.3101325342010033,0.19042753358540557,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,54113002,Chronos-2 (covariates),DHR (local),-0.5248410417096827,0.5998006200021806,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,54113002,Chronos-2 (covariates),LightGBM (global),0.6399457589212473,0.5223425950261296,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,63189002,LightGBM (local),DHR (local),1.7991937871385613,0.07226327797609582,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,63189002,LightGBM (global),DHR (local),0.4744089305225728,0.6353029159570501,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,63189002,CatBoost (global),DHR (local),0.1861591469310965,0.8523544401276246,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,63189002,Chronos-2 (univariate),DHR (local),1.3512348920878976,0.17689930593368547,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,63189002,Chronos-2 (covariates),DHR (local),0.06108428528153509,0.9513032311764484,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,63189002,Chronos-2 (covariates),LightGBM (global),-0.1001963650468483,0.9202067729014828,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,63345002,LightGBM (local),DHR (local),-0.6869857241644741,0.49223718668041216,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,63345002,LightGBM (global),DHR (local),-4.335250908026456,1.590004039346857e-05,0.0014151035950187027,better,Temporal (known stations)
+s1m_calc,7,63345002,CatBoost (global),DHR (local),-3.438179040570103,0.0006076611912761833,0.052866523641027945,n.s.,Temporal (known stations)
+s1m_calc,7,63345002,Chronos-2 (univariate),DHR (local),-1.9428678294275745,0.052288178262476136,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,63345002,Chronos-2 (covariates),DHR (local),-1.1406750954467468,0.25425457107395305,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,63345002,Chronos-2 (covariates),LightGBM (global),0.7030464643448704,0.4821762362486802,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,66002002,LightGBM (local),DHR (local),-0.8118269231613857,0.417069344470119,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,66002002,LightGBM (global),DHR (local),-2.783442784098087,0.005472104961794555,0.4487126068671535,n.s.,Temporal (known stations)
+s1m_calc,7,66002002,CatBoost (global),DHR (local),-2.6414516305104976,0.008374061926609364,0.6699249541287491,n.s.,Temporal (known stations)
+s1m_calc,7,66002002,Chronos-2 (univariate),DHR (local),-1.3799871120896738,0.16787542045756113,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,66002002,Chronos-2 (covariates),DHR (local),-1.5048384597452087,0.1326571854609728,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,66002002,Chronos-2 (covariates),LightGBM (global),-0.555414672034044,0.578725765132921,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,68028003,LightGBM (local),DHR (local),3.785111147274096,0.00016200352660078484,0.014256310340869067,worse,Temporal (known stations)
+s1m_calc,7,68028003,LightGBM (global),DHR (local),0.48321131329872735,0.629042657339403,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,68028003,CatBoost (global),DHR (local),-0.04975114575760502,0.9603298048283613,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,68028003,Chronos-2 (univariate),DHR (local),2.215579482733728,0.026926167059333525,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,68028003,Chronos-2 (covariates),DHR (local),2.1036431584592625,0.035638043733843675,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,68028003,Chronos-2 (covariates),LightGBM (global),1.9975702946416587,0.046011230748882935,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,78646005,LightGBM (local),DHR (local),-0.7361606544831212,0.4617906027922535,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,78646005,LightGBM (global),DHR (local),-0.721041645087934,0.4710378035940618,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,78646005,CatBoost (global),DHR (local),-4.790711661795894,1.8903770211909152e-06,0.00017013393190718236,better,Temporal (known stations)
+s1m_calc,7,78646005,Chronos-2 (univariate),DHR (local),-2.860567665878494,0.0043091933237470095,0.3619722391947488,n.s.,Temporal (known stations)
+s1m_calc,7,78646005,Chronos-2 (covariates),DHR (local),-1.7705306241996677,0.07691697178749496,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,78646005,Chronos-2 (covariates),LightGBM (global),-1.54080023807752,0.12365432942173722,1.0,n.s.,Temporal (known stations)
+s1m_calc,7,86139002,LightGBM (local),DHR (local),0.06551507699049879,0.9477758611646809,1.0,n.s.,Spatial hold-out
+s1m_calc,7,86139002,LightGBM (global),DHR (local),0.8685548946147792,0.3852809554318375,1.0,n.s.,Spatial hold-out
+s1m_calc,7,86139002,CatBoost (global),DHR (local),-0.037154909429386485,0.9703682630613892,1.0,n.s.,Spatial hold-out
+s1m_calc,7,86139002,Chronos-2 (univariate),DHR (local),-0.35042815863225346,0.7260847949344482,1.0,n.s.,Spatial hold-out
+s1m_calc,7,86139002,Chronos-2 (covariates),DHR (local),0.7271767425362986,0.4672731273144556,1.0,n.s.,Spatial hold-out
+s1m_calc,7,86139002,Chronos-2 (covariates),LightGBM (global),0.38267017638784606,0.702038595476734,1.0,n.s.,Spatial hold-out
+s1m_calc,14,12232002,LightGBM (local),DHR (local),2.11523464437706,0.034635322025274286,1.0,n.s.,Spatial hold-out
+s1m_calc,14,12232002,LightGBM (global),DHR (local),-1.1030881290041408,0.2702312622977493,1.0,n.s.,Spatial hold-out
+s1m_calc,14,12232002,CatBoost (global),DHR (local),-1.0217599486765998,0.3071202099854634,1.0,n.s.,Spatial hold-out
+s1m_calc,14,12232002,Chronos-2 (univariate),DHR (local),0.7064537311963078,0.48005630476854766,1.0,n.s.,Spatial hold-out
+s1m_calc,14,12232002,Chronos-2 (covariates),DHR (local),1.9387823919727918,0.05278452774532576,1.0,n.s.,Spatial hold-out
+s1m_calc,14,12232002,Chronos-2 (covariates),LightGBM (global),2.6704483905274627,0.007687222405521023,0.67647557168585,n.s.,Spatial hold-out
+s1m_calc,14,13103002,LightGBM (local),DHR (local),1.2510696037315345,0.21118936495999874,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,13103002,LightGBM (global),DHR (local),0.2826045185052011,0.777536034575109,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,13103002,CatBoost (global),DHR (local),0.08854670607652484,0.9294591460156005,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,13103002,Chronos-2 (univariate),DHR (local),1.897182597565273,0.058079588017174076,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,13103002,Chronos-2 (covariates),DHR (local),1.8761077344279615,0.060919314170769394,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,13103002,Chronos-2 (covariates),LightGBM (global),2.081944421898345,0.03759065728184027,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,21106002,LightGBM (local),DHR (local),0.5927982333309145,0.5534385912330513,1.0,n.s.,Spatial hold-out
+s1m_calc,14,21106002,LightGBM (global),DHR (local),-0.7999234778931471,0.4239286322300371,1.0,n.s.,Spatial hold-out
+s1m_calc,14,21106002,CatBoost (global),DHR (local),-0.7430585699514805,0.4576056053723181,1.0,n.s.,Spatial hold-out
+s1m_calc,14,21106002,Chronos-2 (univariate),DHR (local),0.1442814598680828,0.8853047673365783,1.0,n.s.,Spatial hold-out
+s1m_calc,14,21106002,Chronos-2 (covariates),DHR (local),1.2510652499929416,0.21117790166084557,1.0,n.s.,Spatial hold-out
+s1m_calc,14,21106002,Chronos-2 (covariates),LightGBM (global),1.9012161767842441,0.057536023547217305,1.0,n.s.,Spatial hold-out
+s1m_calc,14,29179002,LightGBM (local),DHR (local),-0.7105525511372622,0.4775128606797461,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,29179002,LightGBM (global),DHR (local),-1.9925639195605531,0.04655713302069024,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,29179002,CatBoost (global),DHR (local),-2.23488067740113,0.025626265873329154,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,29179002,Chronos-2 (univariate),DHR (local),-0.6911821187212287,0.4895976008210664,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,29179002,Chronos-2 (covariates),DHR (local),-0.018972277816109308,0.9848666768463314,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,29179002,Chronos-2 (covariates),LightGBM (global),0.9222623204756529,0.35659492075512056,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,33550003,LightGBM (local),DHR (local),1.5051705772683583,0.13256861289402458,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,33550003,LightGBM (global),DHR (local),-1.8768164655026132,0.06080899387025403,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,33550003,CatBoost (global),DHR (local),-1.7864984646870175,0.07429517293955117,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,33550003,Chronos-2 (univariate),DHR (local),-0.3216695074524285,0.7477644729644017,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,33550003,Chronos-2 (covariates),DHR (local),0.4961062468722382,0.6199190144393468,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,33550003,Chronos-2 (covariates),LightGBM (global),1.3420380815724071,0.17986184782722417,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,34237001,LightGBM (local),DHR (local),-0.4739472506146302,0.6356328790742611,1.0,n.s.,Spatial hold-out
+s1m_calc,14,34237001,LightGBM (global),DHR (local),-1.5296616844023558,0.12639197082521827,1.0,n.s.,Spatial hold-out
+s1m_calc,14,34237001,CatBoost (global),DHR (local),-1.7885391407114002,0.07396799009958921,1.0,n.s.,Spatial hold-out
+s1m_calc,14,34237001,Chronos-2 (univariate),DHR (local),0.9895421834669584,0.32261856134811207,1.0,n.s.,Spatial hold-out
+s1m_calc,14,34237001,Chronos-2 (covariates),DHR (local),0.14661602221874,0.8834623428629681,1.0,n.s.,Spatial hold-out
+s1m_calc,14,34237001,Chronos-2 (covariates),LightGBM (global),1.1671829790792896,0.24339292953293604,1.0,n.s.,Spatial hold-out
+s1m_calc,14,40272002,LightGBM (local),DHR (local),-0.14438173699298837,0.8852257274847913,1.0,n.s.,Spatial hold-out
+s1m_calc,14,40272002,LightGBM (global),DHR (local),0.2572332447630441,0.7970472712663057,1.0,n.s.,Spatial hold-out
+s1m_calc,14,40272002,CatBoost (global),DHR (local),0.6355064461947999,0.5252315560637886,1.0,n.s.,Spatial hold-out
+s1m_calc,14,40272002,Chronos-2 (univariate),DHR (local),0.150617698363122,0.880305166697594,1.0,n.s.,Spatial hold-out
+s1m_calc,14,40272002,Chronos-2 (covariates),DHR (local),0.20810032960084462,0.835189505915988,1.0,n.s.,Spatial hold-out
+s1m_calc,14,40272002,Chronos-2 (covariates),LightGBM (global),0.11093266654890474,0.9116901634937623,1.0,n.s.,Spatial hold-out
+s1m_calc,14,46084002,LightGBM (local),DHR (local),-0.44136303499816737,0.6590381377570371,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,46084002,LightGBM (global),DHR (local),-2.5669488624619787,0.010392932518025907,0.893792196550228,n.s.,Temporal (known stations)
+s1m_calc,14,46084002,CatBoost (global),DHR (local),-2.4387253276055216,0.014898687021611245,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,46084002,Chronos-2 (univariate),DHR (local),-0.2839450885307837,0.7765066372458767,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,46084002,Chronos-2 (covariates),DHR (local),0.20172956139596618,0.8401659652256919,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,46084002,Chronos-2 (covariates),LightGBM (global),1.602882317694042,0.10925169173170485,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,54113002,LightGBM (local),DHR (local),-0.04376973693868615,0.9650959817628678,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,54113002,LightGBM (global),DHR (local),-2.3428252532659783,0.01931778651829574,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,54113002,CatBoost (global),DHR (local),-2.225060262706289,0.02628163074410291,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,54113002,Chronos-2 (univariate),DHR (local),-1.1966186968128951,0.23171589232427228,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,54113002,Chronos-2 (covariates),DHR (local),-0.36733864147281414,0.7134378725642581,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,54113002,Chronos-2 (covariates),LightGBM (global),0.734534064002465,0.4627815834675666,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,63189002,LightGBM (local),DHR (local),1.0041714427058714,0.31551783122423926,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,63189002,LightGBM (global),DHR (local),-0.15290345724688914,0.878502579864021,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,63189002,CatBoost (global),DHR (local),-0.6736671180007385,0.5006651400798521,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,63189002,Chronos-2 (univariate),DHR (local),1.6849599917370095,0.09228123617478193,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,63189002,Chronos-2 (covariates),DHR (local),0.30345523861263995,0.7616006003690152,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,63189002,Chronos-2 (covariates),LightGBM (global),0.3321551077557269,0.7398357091115526,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,63345002,LightGBM (local),DHR (local),-1.5951077778755542,0.1109766976732465,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,63345002,LightGBM (global),DHR (local),-3.8477102145779587,0.0001261148738383769,0.011350338645453921,better,Temporal (known stations)
+s1m_calc,14,63345002,CatBoost (global),DHR (local),-3.5843654081960463,0.00035277624731973166,0.03139708601145612,better,Temporal (known stations)
+s1m_calc,14,63345002,Chronos-2 (univariate),DHR (local),-2.406561957341639,0.016268281225306217,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,63345002,Chronos-2 (covariates),DHR (local),-1.4949325269509073,0.13522017159607735,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,63345002,Chronos-2 (covariates),LightGBM (global),0.04675222761522401,0.9627192291622129,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,66002002,LightGBM (local),DHR (local),-0.9543604002297158,0.34011420706667683,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,66002002,LightGBM (global),DHR (local),-2.2971195069091874,0.02180202243876105,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,66002002,CatBoost (global),DHR (local),-2.0860377816408797,0.037208764636935954,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,66002002,Chronos-2 (univariate),DHR (local),-0.6826474203629758,0.4949756498874628,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,66002002,Chronos-2 (covariates),DHR (local),-1.2788605116877967,0.20122014089356208,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,66002002,Chronos-2 (covariates),LightGBM (global),-0.4436188164801841,0.6574068105454239,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,68028003,LightGBM (local),DHR (local),2.377668763149991,0.017594005291971325,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,68028003,LightGBM (global),DHR (local),0.7981946726922213,0.4249312332766687,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,68028003,CatBoost (global),DHR (local),0.6073824501044081,0.5437235236367151,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,68028003,Chronos-2 (univariate),DHR (local),2.3567961546551532,0.01860933668511577,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,68028003,Chronos-2 (covariates),DHR (local),2.1042041692073106,0.035588989551118826,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,68028003,Chronos-2 (covariates),LightGBM (global),1.9524810624910791,0.05113657838158595,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,78646005,LightGBM (local),DHR (local),-0.37360149374933155,0.7087731417221985,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,78646005,LightGBM (global),DHR (local),0.1998551926374887,0.8416309423643797,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,78646005,CatBoost (global),DHR (local),-2.435295595322673,0.015038406579660707,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,78646005,Chronos-2 (univariate),DHR (local),-2.622576124798946,0.008847936380105309,0.7697704650691619,n.s.,Temporal (known stations)
+s1m_calc,14,78646005,Chronos-2 (covariates),DHR (local),-1.2859722763252,0.19872459825268607,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,78646005,Chronos-2 (covariates),LightGBM (global),-1.2705479982307133,0.20415937428787656,1.0,n.s.,Temporal (known stations)
+s1m_calc,14,86139002,LightGBM (local),DHR (local),-0.04168731005550938,0.9667555699835289,1.0,n.s.,Spatial hold-out
+s1m_calc,14,86139002,LightGBM (global),DHR (local),-0.04751777724634542,0.9621092270054592,1.0,n.s.,Spatial hold-out
+s1m_calc,14,86139002,CatBoost (global),DHR (local),-0.9582201912936057,0.33816325418636395,1.0,n.s.,Spatial hold-out
+s1m_calc,14,86139002,Chronos-2 (univariate),DHR (local),-0.6644125111334772,0.5065662123908845,1.0,n.s.,Spatial hold-out
+s1m_calc,14,86139002,Chronos-2 (covariates),DHR (local),0.5149317533892678,0.6067046357941861,1.0,n.s.,Spatial hold-out
+s1m_calc,14,86139002,Chronos-2 (covariates),LightGBM (global),0.5324427084622113,0.5945274333037263,1.0,n.s.,Spatial hold-out
+s5m,1,12232002,LightGBM (local),DHR (local),-15.959560399383848,1.036456041068834e-51,7.255192287481838e-50,better,Spatial hold-out
+s5m,1,12232002,LightGBM (global),DHR (local),-16.03253550775259,4.008918250913377e-52,2.886421140657632e-50,better,Spatial hold-out
+s5m,1,12232002,CatBoost (global),DHR (local),-13.735572472891068,9.95389901118913e-40,4.976949505594565e-38,better,Spatial hold-out
+s5m,1,12232002,Chronos-2 (univariate),DHR (local),6.407253939723516,2.196328862681929e-10,4.612290611632051e-09,worse,Spatial hold-out
+s5m,1,12232002,Chronos-2 (covariates),DHR (local),-2.3764978467613327,0.017649020364813275,0.12354314255369292,n.s.,Spatial hold-out
+s5m,1,12232002,Chronos-2 (covariates),LightGBM (global),14.888046961993895,8.621898759636782e-46,5.000701280589334e-44,worse,Spatial hold-out
+s5m,1,13103002,LightGBM (local),DHR (local),-8.08059943808545,1.7320368457118212e-15,4.676499483421917e-14,better,Temporal (known stations)
+s5m,1,13103002,LightGBM (global),DHR (local),-8.40783778221371,1.3221983515277123e-16,3.834375219430366e-15,better,Temporal (known stations)
+s5m,1,13103002,CatBoost (global),DHR (local),-5.524612301344087,4.1473383904914636e-08,7.050475263835489e-07,better,Temporal (known stations)
+s5m,1,13103002,Chronos-2 (univariate),DHR (local),7.685706003145198,3.435976622880891e-14,8.589941557202229e-13,worse,Temporal (known stations)
+s5m,1,13103002,Chronos-2 (covariates),DHR (local),3.4290363924465725,0.0006288534388409365,0.0056596809495684285,worse,Temporal (known stations)
+s5m,1,13103002,Chronos-2 (covariates),LightGBM (global),9.587382960805309,6.1145778615630126e-21,2.2012480301626846e-19,worse,Temporal (known stations)
+s5m,1,21106002,LightGBM (local),DHR (local),-15.28943617934103,5.605969134621639e-48,3.475700863465416e-46,better,Spatial hold-out
+s5m,1,21106002,LightGBM (global),DHR (local),-15.14379105284137,3.519961327409451e-47,2.1471764097197653e-45,better,Spatial hold-out
+s5m,1,21106002,CatBoost (global),DHR (local),-13.917981671145759,1.1498600958982378e-40,5.979272498670836e-39,better,Spatial hold-out
+s5m,1,21106002,Chronos-2 (univariate),DHR (local),8.6303452889492,2.1235211808117726e-17,6.582915660516495e-16,worse,Spatial hold-out
+s5m,1,21106002,Chronos-2 (covariates),DHR (local),3.594822703864578,0.0003390644348741181,0.003390644348741181,worse,Spatial hold-out
+s5m,1,21106002,Chronos-2 (covariates),LightGBM (global),15.32765384362328,3.4551967365825247e-48,2.1767739440469907e-46,worse,Spatial hold-out
+s5m,1,29179002,LightGBM (local),DHR (local),-16.423951961952273,2.6041784390242126e-54,2.0052173980486437e-52,better,Temporal (known stations)
+s5m,1,29179002,LightGBM (global),DHR (local),-15.815533805808714,7.338318996533935e-51,4.990056917643076e-49,better,Temporal (known stations)
+s5m,1,29179002,CatBoost (global),DHR (local),-15.872319676909818,3.523441736176905e-51,2.4311747979620644e-49,better,Temporal (known stations)
+s5m,1,29179002,Chronos-2 (univariate),DHR (local),7.9889626022054685,3.451947470686726e-15,8.975063423785487e-14,worse,Temporal (known stations)
+s5m,1,29179002,Chronos-2 (covariates),DHR (local),3.7142852833716242,0.0002141442257335939,0.002355586483069533,worse,Temporal (known stations)
+s5m,1,29179002,Chronos-2 (covariates),LightGBM (global),16.697782147566837,6.880668394137831e-56,5.504534715310265e-54,worse,Temporal (known stations)
+s5m,1,33550003,LightGBM (local),DHR (local),-16.362974047462973,5.257487237040244e-54,3.9956903001505856e-52,better,Temporal (known stations)
+s5m,1,33550003,LightGBM (global),DHR (local),-17.213366826720527,5.927591609858847e-59,5.0384528683800197e-57,better,Temporal (known stations)
+s5m,1,33550003,CatBoost (global),DHR (local),-14.959402840876827,3.544741872361283e-46,2.091397704693157e-44,better,Temporal (known stations)
+s5m,1,33550003,Chronos-2 (univariate),DHR (local),5.911813050115028,4.515654849278139e-09,8.128178728700651e-08,worse,Temporal (known stations)
+s5m,1,33550003,Chronos-2 (covariates),DHR (local),-0.3740457935431537,0.7084426609533456,1.0,n.s.,Temporal (known stations)
+s5m,1,33550003,Chronos-2 (covariates),LightGBM (global),15.620049662910809,8.30691034901195e-50,5.399491726857768e-48,worse,Temporal (known stations)
+s5m,1,34237001,LightGBM (local),DHR (local),-14.537892120167223,6.941100944925358e-44,3.8176055197089466e-42,better,Spatial hold-out
+s5m,1,34237001,LightGBM (global),DHR (local),-8.631192556254698,2.129770817306776e-17,6.582915660516495e-16,better,Spatial hold-out
+s5m,1,34237001,CatBoost (global),DHR (local),-12.086661707199065,1.2057981251169692e-31,5.3055117505146644e-30,better,Spatial hold-out
+s5m,1,34237001,Chronos-2 (univariate),DHR (local),9.860750608633744,5.016007678329909e-22,1.9060829177653653e-20,worse,Spatial hold-out
+s5m,1,34237001,Chronos-2 (covariates),DHR (local),6.356076933163711,3.040851656694325e-10,6.08170331338865e-09,worse,Spatial hold-out
+s5m,1,34237001,Chronos-2 (covariates),LightGBM (global),11.221084166661951,1.006705150603419e-27,4.1274911174740177e-26,worse,Spatial hold-out
+s5m,1,40272002,LightGBM (local),DHR (local),-12.166029591368549,5.116236521779707e-32,2.3023064348008678e-30,better,Spatial hold-out
+s5m,1,40272002,LightGBM (global),DHR (local),-9.569562118598052,6.945479407970116e-21,2.430917792789541e-19,better,Spatial hold-out
+s5m,1,40272002,CatBoost (global),DHR (local),-12.406987417553713,3.7379631606329046e-33,1.756842685497465e-31,better,Spatial hold-out
+s5m,1,40272002,Chronos-2 (univariate),DHR (local),5.247560973052415,1.8523194927268855e-07,2.9637111883630168e-06,worse,Spatial hold-out
+s5m,1,40272002,Chronos-2 (covariates),DHR (local),-0.8535561617570833,0.3935390072247802,1.0,n.s.,Spatial hold-out
+s5m,1,40272002,Chronos-2 (covariates),LightGBM (global),8.365138233087375,1.823866278794088e-16,5.1068255806234464e-15,worse,Spatial hold-out
+s5m,1,46084002,LightGBM (local),DHR (local),-17.07282818191132,4.6044042008900396e-58,3.8216554867387327e-56,better,Temporal (known stations)
+s5m,1,46084002,LightGBM (global),DHR (local),-15.549783812377928,2.267782182471934e-49,1.4513805967820377e-47,better,Temporal (known stations)
+s5m,1,46084002,CatBoost (global),DHR (local),-13.797499723423709,5.133682611175866e-40,2.618178131699692e-38,better,Temporal (known stations)
+s5m,1,46084002,Chronos-2 (univariate),DHR (local),9.622289865382447,4.356548683541128e-21,1.6119230129102172e-19,worse,Temporal (known stations)
+s5m,1,46084002,Chronos-2 (covariates),DHR (local),4.503101589194618,7.421723815421454e-06,8.906068578505745e-05,worse,Temporal (known stations)
+s5m,1,46084002,Chronos-2 (covariates),LightGBM (global),15.992186594669928,7.607374559137369e-52,5.401235936987532e-50,worse,Temporal (known stations)
+s5m,1,54113002,LightGBM (local),DHR (local),-16.19132158369149,5.367741062105539e-53,3.9721283859580985e-51,better,Temporal (known stations)
+s5m,1,54113002,LightGBM (global),DHR (local),-16.2137171535204,4.0025133016929296e-53,3.0018849762696975e-51,better,Temporal (known stations)
+s5m,1,54113002,CatBoost (global),DHR (local),-14.597156107540583,3.2838734568891234e-44,1.838969135857909e-42,better,Temporal (known stations)
+s5m,1,54113002,Chronos-2 (univariate),DHR (local),8.981197845297826,1.1524580198712126e-18,3.9183572675621226e-17,worse,Temporal (known stations)
+s5m,1,54113002,Chronos-2 (covariates),DHR (local),5.212781097553042,2.224708541301626e-07,3.337062811952439e-06,worse,Temporal (known stations)
+s5m,1,54113002,Chronos-2 (covariates),LightGBM (global),16.423249089867507,2.53928638685261e-54,1.9806433817450358e-52,worse,Temporal (known stations)
+s5m,1,63189002,LightGBM (local),DHR (local),-17.172386187753798,1.0342735712147396e-58,8.687897998203813e-57,better,Temporal (known stations)
+s5m,1,63189002,LightGBM (global),DHR (local),-7.361391270524098,3.5677157957583825e-13,8.205746330244279e-12,better,Temporal (known stations)
+s5m,1,63189002,CatBoost (global),DHR (local),-0.05795721797349974,0.9537932805992972,1.0,n.s.,Temporal (known stations)
+s5m,1,63189002,Chronos-2 (univariate),DHR (local),11.252089156889602,7.157251396297341e-28,3.006045586444883e-26,worse,Temporal (known stations)
+s5m,1,63189002,Chronos-2 (covariates),DHR (local),6.5128631721400625,1.1213663579519607e-10,2.4670059874943135e-09,worse,Temporal (known stations)
+s5m,1,63189002,Chronos-2 (covariates),LightGBM (global),12.200212813254542,3.427266144767034e-32,1.5765424265928356e-30,worse,Temporal (known stations)
+s5m,1,63345002,LightGBM (local),DHR (local),-15.65911448094426,5.031223496329979e-50,3.320607507577786e-48,better,Temporal (known stations)
+s5m,1,63345002,LightGBM (global),DHR (local),-14.979220660047178,2.7679697162077385e-46,1.660781829724643e-44,better,Temporal (known stations)
+s5m,1,63345002,CatBoost (global),DHR (local),-10.960616531569057,1.3438540602824568e-26,5.375416241129828e-25,better,Temporal (known stations)
+s5m,1,63345002,Chronos-2 (univariate),DHR (local),7.43317988292482,2.1323875312186152e-13,5.117730074924676e-12,worse,Temporal (known stations)
+s5m,1,63345002,Chronos-2 (covariates),DHR (local),0.105406765852715,0.9160723526288991,1.0,n.s.,Temporal (known stations)
+s5m,1,63345002,Chronos-2 (covariates),LightGBM (global),13.919620461182657,1.1276777359664374e-40,5.976692000622118e-39,worse,Temporal (known stations)
+s5m,1,66002002,LightGBM (local),DHR (local),-13.223041231096756,3.951517098896574e-37,1.9362433784593213e-35,better,Temporal (known stations)
+s5m,1,66002002,LightGBM (global),DHR (local),-13.054667830842691,2.6971530151348982e-36,1.2946334472647512e-34,better,Temporal (known stations)
+s5m,1,66002002,CatBoost (global),DHR (local),-10.047225027456607,8.932066722690449e-23,3.483506021849275e-21,better,Temporal (known stations)
+s5m,1,66002002,Chronos-2 (univariate),DHR (local),5.05958546115287,4.92789474904573e-07,6.899052648664021e-06,worse,Temporal (known stations)
+s5m,1,66002002,Chronos-2 (covariates),DHR (local),1.4732039219235302,0.14098476341089125,0.8459085804653474,n.s.,Temporal (known stations)
+s5m,1,66002002,Chronos-2 (covariates),LightGBM (global),11.940939690405592,5.630556148669403e-31,2.4211391439278433e-29,worse,Temporal (known stations)
+s5m,1,68028003,LightGBM (local),DHR (local),-16.543162674314843,5.1297149443978245e-55,4.052474806074281e-53,better,Temporal (known stations)
+s5m,1,68028003,LightGBM (global),DHR (local),-17.659348204797215,1.4216344380287322e-61,1.279470994225859e-59,better,Temporal (known stations)
+s5m,1,68028003,CatBoost (global),DHR (local),-15.701707472729622,3.055364767450328e-50,2.04709439419172e-48,better,Temporal (known stations)
+s5m,1,68028003,Chronos-2 (univariate),DHR (local),8.752485131458263,7.811281930984013e-18,2.499610217914884e-16,worse,Temporal (known stations)
+s5m,1,68028003,Chronos-2 (covariates),DHR (local),2.4415557965780383,0.01478232174961558,0.11825857399692465,n.s.,Temporal (known stations)
+s5m,1,68028003,Chronos-2 (covariates),LightGBM (global),17.535781833139765,7.772561036275443e-61,6.7621281015596355e-59,worse,Temporal (known stations)
+s5m,1,78646005,LightGBM (local),DHR (local),-17.59962960770051,4.4750894685258416e-61,3.9380787323027407e-59,better,Temporal (known stations)
+s5m,1,78646005,LightGBM (global),DHR (local),-17.520722793832245,1.3159807620990312e-60,1.1317434554051668e-58,better,Temporal (known stations)
+s5m,1,78646005,CatBoost (global),DHR (local),-13.976651872738108,6.83453005870149e-41,3.6906462316988045e-39,better,Temporal (known stations)
+s5m,1,78646005,Chronos-2 (univariate),DHR (local),8.841009604977433,3.843112900477614e-18,1.2682272571576127e-16,worse,Temporal (known stations)
+s5m,1,78646005,Chronos-2 (covariates),DHR (local),4.95167237296457,8.546732493256339e-07,1.1110752241233241e-05,worse,Temporal (known stations)
+s5m,1,78646005,Chronos-2 (covariates),LightGBM (global),17.67087345780962,1.686024285222798e-61,1.5005616138482901e-59,worse,Temporal (known stations)
+s5m,1,86139002,LightGBM (local),DHR (local),-17.04075548203807,6.150909344460186e-58,5.043745662457353e-56,better,Spatial hold-out
+s5m,1,86139002,LightGBM (global),DHR (local),-16.909326018964933,3.619441554364516e-57,2.931747659035258e-55,better,Spatial hold-out
+s5m,1,86139002,CatBoost (global),DHR (local),-16.07157022980032,2.4093140119957026e-52,1.7587992287568629e-50,better,Spatial hold-out
+s5m,1,86139002,Chronos-2 (univariate),DHR (local),6.280403196935391,4.861645727788529e-10,9.237126882798204e-09,worse,Spatial hold-out
+s5m,1,86139002,Chronos-2 (covariates),DHR (local),1.0227206090854952,0.3066658517557951,1.0,n.s.,Spatial hold-out
+s5m,1,86139002,Chronos-2 (covariates),LightGBM (global),14.838574057079661,1.5941539266520248e-45,9.086677381916542e-44,worse,Spatial hold-out
+s5m,7,12232002,LightGBM (local),DHR (local),0.41119639536623304,0.681008992602769,1.0,n.s.,Spatial hold-out
+s5m,7,12232002,LightGBM (global),DHR (local),-3.6061922001730933,0.00032472390293481363,0.025003740525980648,better,Spatial hold-out
+s5m,7,12232002,CatBoost (global),DHR (local),-2.6376006026047554,0.008467804122589042,0.4996004432327535,n.s.,Spatial hold-out
+s5m,7,12232002,Chronos-2 (univariate),DHR (local),3.029354570023689,0.0025082327592362294,0.1630351293503549,n.s.,Spatial hold-out
+s5m,7,12232002,Chronos-2 (covariates),DHR (local),1.0194585581059925,0.30821050074562484,1.0,n.s.,Spatial hold-out
+s5m,7,12232002,Chronos-2 (covariates),LightGBM (global),2.804821444792069,0.00512350479181379,0.3227808018842688,n.s.,Spatial hold-out
+s5m,7,13103002,LightGBM (local),DHR (local),-1.6273472854628876,0.1039599899337644,1.0,n.s.,Temporal (known stations)
+s5m,7,13103002,LightGBM (global),DHR (local),-3.432775903612766,0.0006204691868902682,0.04529425064298958,better,Temporal (known stations)
+s5m,7,13103002,CatBoost (global),DHR (local),-3.530517382352348,0.0004325311516749889,0.03200730522394918,better,Temporal (known stations)
+s5m,7,13103002,Chronos-2 (univariate),DHR (local),0.9562125640021972,0.33918246597925905,1.0,n.s.,Temporal (known stations)
+s5m,7,13103002,Chronos-2 (covariates),DHR (local),-0.22953265383460203,0.818499142144344,1.0,n.s.,Temporal (known stations)
+s5m,7,13103002,Chronos-2 (covariates),LightGBM (global),1.3552683873836229,0.1756202359915219,1.0,n.s.,Temporal (known stations)
+s5m,7,21106002,LightGBM (local),DHR (local),-0.6748786912196306,0.49989530760526313,1.0,n.s.,Spatial hold-out
+s5m,7,21106002,LightGBM (global),DHR (local),-2.587253648852236,0.009802393296148243,0.5685388111765981,n.s.,Spatial hold-out
+s5m,7,21106002,CatBoost (global),DHR (local),-4.940146238272118,9.023118230998538e-07,7.850112860968728e-05,better,Spatial hold-out
+s5m,7,21106002,Chronos-2 (univariate),DHR (local),2.845981982520559,0.004510052467585952,0.28864335792550094,n.s.,Spatial hold-out
+s5m,7,21106002,Chronos-2 (covariates),DHR (local),0.8158763267737507,0.4147483105473969,1.0,n.s.,Spatial hold-out
+s5m,7,21106002,Chronos-2 (covariates),LightGBM (global),1.6653261095086078,0.09613376187633586,1.0,n.s.,Spatial hold-out
+s5m,7,29179002,LightGBM (local),DHR (local),-1.3893800450593856,0.16500331959528597,1.0,n.s.,Temporal (known stations)
+s5m,7,29179002,LightGBM (global),DHR (local),-1.7815541261343055,0.075102652382777,1.0,n.s.,Temporal (known stations)
+s5m,7,29179002,CatBoost (global),DHR (local),-3.7339145430248526,0.0001983578799399733,0.016265346155077808,better,Temporal (known stations)
+s5m,7,29179002,Chronos-2 (univariate),DHR (local),1.5464926437389996,0.12227832339039278,1.0,n.s.,Temporal (known stations)
+s5m,7,29179002,Chronos-2 (covariates),DHR (local),0.025590250972043784,0.9795888851527199,1.0,n.s.,Temporal (known stations)
+s5m,7,29179002,Chronos-2 (covariates),LightGBM (global),0.7976859103149301,0.42522796615217984,1.0,n.s.,Temporal (known stations)
+s5m,7,33550003,LightGBM (local),DHR (local),0.10333509660812235,0.9177159432437407,1.0,n.s.,Temporal (known stations)
+s5m,7,33550003,LightGBM (global),DHR (local),-3.309183575703135,0.0009661537084236583,0.06569845217280876,n.s.,Temporal (known stations)
+s5m,7,33550003,CatBoost (global),DHR (local),-3.420349564333814,0.0006484664244202308,0.04668958255825662,better,Temporal (known stations)
+s5m,7,33550003,Chronos-2 (univariate),DHR (local),2.2646929194969254,0.023726360819048213,1.0,n.s.,Temporal (known stations)
+s5m,7,33550003,Chronos-2 (covariates),DHR (local),0.7186447750273895,0.47251313341590406,1.0,n.s.,Temporal (known stations)
+s5m,7,33550003,Chronos-2 (covariates),LightGBM (global),2.1467010042019914,0.03203623944099202,1.0,n.s.,Temporal (known stations)
+s5m,7,34237001,LightGBM (local),DHR (local),-1.2187337742661701,0.22321016620162903,1.0,n.s.,Spatial hold-out
+s5m,7,34237001,LightGBM (global),DHR (local),-1.1612967557987461,0.2457766555876233,1.0,n.s.,Spatial hold-out
+s5m,7,34237001,CatBoost (global),DHR (local),-7.700798512507385,3.034584573229994e-14,2.7311261159069947e-12,better,Spatial hold-out
+s5m,7,34237001,Chronos-2 (univariate),DHR (local),2.2999711258735314,0.021638965014396442,1.0,n.s.,Spatial hold-out
+s5m,7,34237001,Chronos-2 (covariates),DHR (local),0.2814417048446715,0.7784252994040594,1.0,n.s.,Spatial hold-out
+s5m,7,34237001,Chronos-2 (covariates),LightGBM (global),0.7359693010429872,0.46190845454303864,1.0,n.s.,Spatial hold-out
+s5m,7,40272002,LightGBM (local),DHR (local),-2.0783160851068376,0.03791443563701625,1.0,n.s.,Spatial hold-out
+s5m,7,40272002,LightGBM (global),DHR (local),-3.6578216806576402,0.0002665586200250622,0.02079157236195485,better,Spatial hold-out
+s5m,7,40272002,CatBoost (global),DHR (local),-5.608794992883482,2.583300111510801e-08,2.2991370992446127e-06,better,Spatial hold-out
+s5m,7,40272002,Chronos-2 (univariate),DHR (local),0.19191078245567222,0.847847934601056,1.0,n.s.,Spatial hold-out
+s5m,7,40272002,Chronos-2 (covariates),DHR (local),-2.10524730554303,0.035498772269605454,1.0,n.s.,Spatial hold-out
+s5m,7,40272002,Chronos-2 (covariates),LightGBM (global),-0.13799640427442983,0.8902688172240564,1.0,n.s.,Spatial hold-out
+s5m,7,46084002,LightGBM (local),DHR (local),0.3366121987075377,0.736474593233412,1.0,n.s.,Temporal (known stations)
+s5m,7,46084002,LightGBM (global),DHR (local),-3.723831040756189,0.00020634941295082234,0.01671430244901661,better,Temporal (known stations)
+s5m,7,46084002,CatBoost (global),DHR (local),-5.378360624752731,9.209931569170737e-08,8.104739780870249e-06,better,Temporal (known stations)
+s5m,7,46084002,Chronos-2 (univariate),DHR (local),3.1025377713377105,0.0019684677359631917,0.12991887057357066,n.s.,Temporal (known stations)
+s5m,7,46084002,Chronos-2 (covariates),DHR (local),0.6500725146382015,0.5157835032955577,1.0,n.s.,Temporal (known stations)
+s5m,7,46084002,Chronos-2 (covariates),LightGBM (global),2.0050020571797873,0.04521178828660575,1.0,n.s.,Temporal (known stations)
+s5m,7,54113002,LightGBM (local),DHR (local),-0.13467794658231017,0.892891442807589,1.0,n.s.,Temporal (known stations)
+s5m,7,54113002,LightGBM (global),DHR (local),-3.1525235197604684,0.0016629680044301022,0.11141885629681685,n.s.,Temporal (known stations)
+s5m,7,54113002,CatBoost (global),DHR (local),-3.7007473078234945,0.00022573793629991254,0.01783329696769309,better,Temporal (known stations)
+s5m,7,54113002,Chronos-2 (univariate),DHR (local),2.2677751280271745,0.02353852839669523,1.0,n.s.,Temporal (known stations)
+s5m,7,54113002,Chronos-2 (covariates),DHR (local),0.06840644581809058,0.945474671646286,1.0,n.s.,Temporal (known stations)
+s5m,7,54113002,Chronos-2 (covariates),LightGBM (global),1.101416832093902,0.27095910681308005,1.0,n.s.,Temporal (known stations)
+s5m,7,63189002,LightGBM (local),DHR (local),-4.0018879100079685,6.706615128026036e-05,0.00556649055626161,better,Temporal (known stations)
+s5m,7,63189002,LightGBM (global),DHR (local),-4.036220204168241,5.809676895270927e-05,0.004880128592027578,better,Temporal (known stations)
+s5m,7,63189002,CatBoost (global),DHR (local),-2.751247784548413,0.006034804790055608,0.3741578969834477,n.s.,Temporal (known stations)
+s5m,7,63189002,Chronos-2 (univariate),DHR (local),2.4144178834689063,0.01592353105660054,0.8917177391696303,n.s.,Temporal (known stations)
+s5m,7,63189002,Chronos-2 (covariates),DHR (local),-0.5012984960539654,0.616261824756764,1.0,n.s.,Temporal (known stations)
+s5m,7,63189002,Chronos-2 (covariates),LightGBM (global),1.2313843326519973,0.21844354983652825,1.0,n.s.,Temporal (known stations)
+s5m,7,63345002,LightGBM (local),DHR (local),-2.4006808459888256,0.01653065052464021,0.8926551283305714,n.s.,Temporal (known stations)
+s5m,7,63345002,LightGBM (global),DHR (local),-3.3492820129302587,0.0008378159005891871,0.0586471130412431,n.s.,Temporal (known stations)
+s5m,7,63345002,CatBoost (global),DHR (local),-2.4126382741316292,0.016001058971634625,0.8917177391696303,n.s.,Temporal (known stations)
+s5m,7,63345002,Chronos-2 (univariate),DHR (local),0.5480921684424249,0.5837403302903954,1.0,n.s.,Temporal (known stations)
+s5m,7,63345002,Chronos-2 (covariates),DHR (local),-1.3101673396806315,0.19041399807890827,1.0,n.s.,Temporal (known stations)
+s5m,7,63345002,Chronos-2 (covariates),LightGBM (global),0.19107604079396728,0.8485014399454132,1.0,n.s.,Temporal (known stations)
+s5m,7,66002002,LightGBM (local),DHR (local),-1.1910052303271739,0.23391081995256946,1.0,n.s.,Temporal (known stations)
+s5m,7,66002002,LightGBM (global),DHR (local),-2.750680179055434,0.006045648608281897,0.3741578969834477,n.s.,Temporal (known stations)
+s5m,7,66002002,CatBoost (global),DHR (local),-3.5697716042020944,0.0003728537931362825,0.027964034485221185,better,Temporal (known stations)
+s5m,7,66002002,Chronos-2 (univariate),DHR (local),0.34525576823685444,0.7299687100187529,1.0,n.s.,Temporal (known stations)
+s5m,7,66002002,Chronos-2 (covariates),DHR (local),-1.3539830898618368,0.1760224222963793,1.0,n.s.,Temporal (known stations)
+s5m,7,66002002,Chronos-2 (covariates),LightGBM (global),0.03989062738955552,0.9681876284047599,1.0,n.s.,Temporal (known stations)
+s5m,7,68028003,LightGBM (local),DHR (local),1.00374557430769,0.31572403405405447,1.0,n.s.,Temporal (known stations)
+s5m,7,68028003,LightGBM (global),DHR (local),-2.3087706557316077,0.02114267905130678,1.0,n.s.,Temporal (known stations)
+s5m,7,68028003,CatBoost (global),DHR (local),-3.3407788677085652,0.0008637599683187065,0.059599437813990755,n.s.,Temporal (known stations)
+s5m,7,68028003,Chronos-2 (univariate),DHR (local),4.276422069683251,2.0656787090758194e-05,0.0017558269027144464,worse,Temporal (known stations)
+s5m,7,68028003,Chronos-2 (covariates),DHR (local),1.5621402068846955,0.11854523331112404,1.0,n.s.,Temporal (known stations)
+s5m,7,68028003,Chronos-2 (covariates),LightGBM (global),2.492431041844695,0.012834812177592645,0.7315842941227807,n.s.,Temporal (known stations)
+s5m,7,78646005,LightGBM (local),DHR (local),0.7423079172257352,0.45806371244929656,1.0,n.s.,Temporal (known stations)
+s5m,7,78646005,LightGBM (global),DHR (local),-2.059058828614928,0.039730194985686806,1.0,n.s.,Temporal (known stations)
+s5m,7,78646005,CatBoost (global),DHR (local),-3.5933821136664115,0.00034126718923894106,0.02593630638215952,better,Temporal (known stations)
+s5m,7,78646005,Chronos-2 (univariate),DHR (local),4.940680957441001,9.029016373526259e-07,7.850112860968728e-05,worse,Temporal (known stations)
+s5m,7,78646005,Chronos-2 (covariates),DHR (local),2.650385695089575,0.008158636336385817,0.489518180183149,n.s.,Temporal (known stations)
+s5m,7,78646005,Chronos-2 (covariates),LightGBM (global),3.7049380383479322,0.00022225627021949638,0.01778050161755971,worse,Temporal (known stations)
+s5m,7,86139002,LightGBM (local),DHR (local),-0.8408319221308951,0.4006256697586812,1.0,n.s.,Spatial hold-out
+s5m,7,86139002,LightGBM (global),DHR (local),-0.0906947916288107,0.9277516963340089,1.0,n.s.,Spatial hold-out
+s5m,7,86139002,CatBoost (global),DHR (local),-1.1506338134545286,0.2501341228288025,1.0,n.s.,Spatial hold-out
+s5m,7,86139002,Chronos-2 (univariate),DHR (local),3.4165803629309495,0.00065741329628363,0.04668958255825662,worse,Spatial hold-out
+s5m,7,86139002,Chronos-2 (covariates),DHR (local),0.9447846383479592,0.34497725484465613,1.0,n.s.,Spatial hold-out
+s5m,7,86139002,Chronos-2 (covariates),LightGBM (global),0.7472991234335334,0.4550434600384533,1.0,n.s.,Spatial hold-out
+s5m,14,12232002,LightGBM (local),DHR (local),0.6411930806173067,0.5215314207835577,1.0,n.s.,Spatial hold-out
+s5m,14,12232002,LightGBM (global),DHR (local),-1.097145709796538,0.27281891247656076,1.0,n.s.,Spatial hold-out
+s5m,14,12232002,CatBoost (global),DHR (local),-1.3896356708545203,0.16492200572561652,1.0,n.s.,Spatial hold-out
+s5m,14,12232002,Chronos-2 (univariate),DHR (local),3.555106889691818,0.00039395047463135636,0.03348579034366529,worse,Spatial hold-out
+s5m,14,12232002,Chronos-2 (covariates),DHR (local),1.5150270208683674,0.1300541551653717,1.0,n.s.,Spatial hold-out
+s5m,14,12232002,Chronos-2 (covariates),LightGBM (global),2.197944629907129,0.02816179422790972,1.0,n.s.,Spatial hold-out
+s5m,14,13103002,LightGBM (local),DHR (local),-0.040654472073075064,0.9675790496461855,1.0,n.s.,Temporal (known stations)
+s5m,14,13103002,LightGBM (global),DHR (local),-1.7117354247499421,0.08723933821296374,1.0,n.s.,Temporal (known stations)
+s5m,14,13103002,CatBoost (global),DHR (local),-1.6091970521217307,0.10787242860285591,1.0,n.s.,Temporal (known stations)
+s5m,14,13103002,Chronos-2 (univariate),DHR (local),1.1370039327284573,0.25579481922301683,1.0,n.s.,Temporal (known stations)
+s5m,14,13103002,Chronos-2 (covariates),DHR (local),-0.2633610743612385,0.7923237165417774,1.0,n.s.,Temporal (known stations)
+s5m,14,13103002,Chronos-2 (covariates),LightGBM (global),0.5520898004571437,0.5810037602128758,1.0,n.s.,Temporal (known stations)
+s5m,14,21106002,LightGBM (local),DHR (local),0.3708494075222102,0.7108214301778562,1.0,n.s.,Spatial hold-out
+s5m,14,21106002,LightGBM (global),DHR (local),0.40725114011714736,0.6839031422758064,1.0,n.s.,Spatial hold-out
+s5m,14,21106002,CatBoost (global),DHR (local),-1.4550482869130046,0.14594249596987435,1.0,n.s.,Spatial hold-out
+s5m,14,21106002,Chronos-2 (univariate),DHR (local),2.8924167447268716,0.0038985469112420798,0.3118837528993664,n.s.,Spatial hold-out
+s5m,14,21106002,Chronos-2 (covariates),DHR (local),1.0855159498465834,0.27793212223332386,1.0,n.s.,Spatial hold-out
+s5m,14,21106002,Chronos-2 (covariates),LightGBM (global),1.0186236416352878,0.3086066780055998,1.0,n.s.,Spatial hold-out
+s5m,14,29179002,LightGBM (local),DHR (local),-0.627126509577802,0.5307087389124354,1.0,n.s.,Temporal (known stations)
+s5m,14,29179002,LightGBM (global),DHR (local),-0.6957343708702204,0.4867447373567275,1.0,n.s.,Temporal (known stations)
+s5m,14,29179002,CatBoost (global),DHR (local),-1.6537615847720202,0.09846629484838881,1.0,n.s.,Temporal (known stations)
+s5m,14,29179002,Chronos-2 (univariate),DHR (local),1.9437400192003385,0.05218603702373235,1.0,n.s.,Temporal (known stations)
+s5m,14,29179002,Chronos-2 (covariates),DHR (local),0.6099762749758069,0.5420057215923272,1.0,n.s.,Temporal (known stations)
+s5m,14,29179002,Chronos-2 (covariates),LightGBM (global),0.8161715779915768,0.41458181881015244,1.0,n.s.,Temporal (known stations)
+s5m,14,33550003,LightGBM (local),DHR (local),1.4111550767583405,0.1584829444345748,1.0,n.s.,Temporal (known stations)
+s5m,14,33550003,LightGBM (global),DHR (local),-1.1228231398091344,0.26175874110090047,1.0,n.s.,Temporal (known stations)
+s5m,14,33550003,CatBoost (global),DHR (local),-1.6754535878269232,0.0941307716033789,1.0,n.s.,Temporal (known stations)
+s5m,14,33550003,Chronos-2 (univariate),DHR (local),2.4429606523161507,0.014724501961643325,1.0,n.s.,Temporal (known stations)
+s5m,14,33550003,Chronos-2 (covariates),DHR (local),0.5267579265525943,0.598468391089514,1.0,n.s.,Temporal (known stations)
+s5m,14,33550003,Chronos-2 (covariates),LightGBM (global),1.0888616973749041,0.27645446170855514,1.0,n.s.,Temporal (known stations)
+s5m,14,34237001,LightGBM (local),DHR (local),-0.7000668698425745,0.48403561853013666,1.0,n.s.,Spatial hold-out
+s5m,14,34237001,LightGBM (global),DHR (local),-1.0214525933626146,0.3072677512407573,1.0,n.s.,Spatial hold-out
+s5m,14,34237001,CatBoost (global),DHR (local),-2.2525657960567114,0.0244857408392722,1.0,n.s.,Spatial hold-out
+s5m,14,34237001,Chronos-2 (univariate),DHR (local),2.3982055212084568,0.016643726247730035,1.0,n.s.,Spatial hold-out
+s5m,14,34237001,Chronos-2 (covariates),DHR (local),0.29046129341723953,0.7715188645178712,1.0,n.s.,Spatial hold-out
+s5m,14,34237001,Chronos-2 (covariates),LightGBM (global),0.7198525181960954,0.4717708363778482,1.0,n.s.,Spatial hold-out
+s5m,14,40272002,LightGBM (local),DHR (local),-2.1332897356642997,0.033124415436972664,1.0,n.s.,Spatial hold-out
+s5m,14,40272002,LightGBM (global),DHR (local),-2.9113674201764033,0.0036719675667148985,0.30110134047062165,n.s.,Spatial hold-out
+s5m,14,40272002,CatBoost (global),DHR (local),-4.19540079295399,2.9459484038081552e-05,0.002600059280393363,better,Spatial hold-out
+s5m,14,40272002,Chronos-2 (univariate),DHR (local),0.8709785784108749,0.3839581620380126,1.0,n.s.,Spatial hold-out
+s5m,14,40272002,Chronos-2 (covariates),DHR (local),-1.3702912444763897,0.1708789305826792,1.0,n.s.,Spatial hold-out
+s5m,14,40272002,Chronos-2 (covariates),LightGBM (global),-0.016720570288398455,0.9866626051397133,1.0,n.s.,Spatial hold-out
+s5m,14,46084002,LightGBM (local),DHR (local),0.6952797616742467,0.4870290081962534,1.0,n.s.,Temporal (known stations)
+s5m,14,46084002,LightGBM (global),DHR (local),-0.6574262744614005,0.5110464275100668,1.0,n.s.,Temporal (known stations)
+s5m,14,46084002,CatBoost (global),DHR (local),-1.8609173050558723,0.06302643696931447,1.0,n.s.,Temporal (known stations)
+s5m,14,46084002,Chronos-2 (univariate),DHR (local),3.4505574103487286,0.0005809718610465859,0.04822066446686663,worse,Temporal (known stations)
+s5m,14,46084002,Chronos-2 (covariates),DHR (local),1.1205410321470848,0.26273146717436047,1.0,n.s.,Temporal (known stations)
+s5m,14,46084002,Chronos-2 (covariates),LightGBM (global),1.385468273079105,0.16619432542429974,1.0,n.s.,Temporal (known stations)
+s5m,14,54113002,LightGBM (local),DHR (local),0.6089441497855597,0.5426886967653487,1.0,n.s.,Temporal (known stations)
+s5m,14,54113002,LightGBM (global),DHR (local),0.029542304178512058,0.9764375027294152,1.0,n.s.,Temporal (known stations)
+s5m,14,54113002,CatBoost (global),DHR (local),-1.1558089122853403,0.24801330529311355,1.0,n.s.,Temporal (known stations)
+s5m,14,54113002,Chronos-2 (univariate),DHR (local),2.1169638506075295,0.03448960362415475,1.0,n.s.,Temporal (known stations)
+s5m,14,54113002,Chronos-2 (covariates),DHR (local),0.1891553097531799,0.8500064043976077,1.0,n.s.,Temporal (known stations)
+s5m,14,54113002,Chronos-2 (covariates),LightGBM (global),0.164995403795713,0.8689782775603042,1.0,n.s.,Temporal (known stations)
+s5m,14,63189002,LightGBM (local),DHR (local),-0.6689403118490121,0.5036745555075036,1.0,n.s.,Temporal (known stations)
+s5m,14,63189002,LightGBM (global),DHR (local),-1.4195890002086826,0.15601198228908048,1.0,n.s.,Temporal (known stations)
+s5m,14,63189002,CatBoost (global),DHR (local),-1.2280540556015802,0.21969057769883657,1.0,n.s.,Temporal (known stations)
+s5m,14,63189002,Chronos-2 (univariate),DHR (local),2.8175306552501094,0.004926476380782072,0.38426515770100156,n.s.,Temporal (known stations)
+s5m,14,63189002,Chronos-2 (covariates),DHR (local),1.1240542279994583,0.26123637728620325,1.0,n.s.,Temporal (known stations)
+s5m,14,63189002,Chronos-2 (covariates),LightGBM (global),1.483201918045266,0.1383085242268564,1.0,n.s.,Temporal (known stations)
+s5m,14,63345002,LightGBM (local),DHR (local),-1.8634002070101707,0.06267351802810442,1.0,n.s.,Temporal (known stations)
+s5m,14,63345002,LightGBM (global),DHR (local),-2.8602949441079835,0.004312873223275866,0.3407169846387934,n.s.,Temporal (known stations)
+s5m,14,63345002,CatBoost (global),DHR (local),-3.547484287395256,0.00040539306550130586,0.03405301750210969,better,Temporal (known stations)
+s5m,14,63345002,Chronos-2 (univariate),DHR (local),0.37265645181699414,0.7094762689438185,1.0,n.s.,Temporal (known stations)
+s5m,14,63345002,Chronos-2 (covariates),DHR (local),-1.3778478830645144,0.16853176673217876,1.0,n.s.,Temporal (known stations)
+s5m,14,63345002,Chronos-2 (covariates),LightGBM (global),-0.163550076307337,0.8701155288742918,1.0,n.s.,Temporal (known stations)
+s5m,14,66002002,LightGBM (local),DHR (local),-1.7005521674977493,0.0893123618465197,1.0,n.s.,Temporal (known stations)
+s5m,14,66002002,LightGBM (global),DHR (local),-2.0475838210765587,0.04084007505369775,1.0,n.s.,Temporal (known stations)
+s5m,14,66002002,CatBoost (global),DHR (local),-2.5177815646627106,0.011952079022301856,0.9203100847172428,n.s.,Temporal (known stations)
+s5m,14,66002002,Chronos-2 (univariate),DHR (local),0.8004845225550022,0.42360456059080287,1.0,n.s.,Temporal (known stations)
+s5m,14,66002002,Chronos-2 (covariates),DHR (local),-1.2541477354166621,0.21005719864566158,1.0,n.s.,Temporal (known stations)
+s5m,14,66002002,Chronos-2 (covariates),LightGBM (global),-0.2434785191051932,0.8076805380397599,1.0,n.s.,Temporal (known stations)
+s5m,14,68028003,LightGBM (local),DHR (local),1.9210357935892703,0.05498778720510986,1.0,n.s.,Temporal (known stations)
+s5m,14,68028003,LightGBM (global),DHR (local),0.8344058501448995,0.40423515053394266,1.0,n.s.,Temporal (known stations)
+s5m,14,68028003,CatBoost (global),DHR (local),-0.27129831296007145,0.7862129738201108,1.0,n.s.,Temporal (known stations)
+s5m,14,68028003,Chronos-2 (univariate),DHR (local),4.197277369328041,2.9214149217902955e-05,0.002600059280393363,worse,Temporal (known stations)
+s5m,14,68028003,Chronos-2 (covariates),DHR (local),2.022095616632455,0.04341036800474509,1.0,n.s.,Temporal (known stations)
+s5m,14,68028003,Chronos-2 (covariates),LightGBM (global),1.8855307156670003,0.059623977059961975,1.0,n.s.,Temporal (known stations)
+s5m,14,78646005,LightGBM (local),DHR (local),3.744992186614262,0.0001900140616879974,0.016341209305167775,worse,Temporal (known stations)
+s5m,14,78646005,LightGBM (global),DHR (local),1.700531322209155,0.08932161220918602,1.0,n.s.,Temporal (known stations)
+s5m,14,78646005,CatBoost (global),DHR (local),0.2613189364553778,0.7938968536527238,1.0,n.s.,Temporal (known stations)
+s5m,14,78646005,Chronos-2 (univariate),DHR (local),5.0726817592246505,4.6214032019055804e-07,4.159262881715022e-05,worse,Temporal (known stations)
+s5m,14,78646005,Chronos-2 (covariates),DHR (local),2.9076588019267255,0.0037166284055424274,0.30110134047062165,n.s.,Temporal (known stations)
+s5m,14,78646005,Chronos-2 (covariates),LightGBM (global),2.1590043243226726,0.031071575060316454,1.0,n.s.,Temporal (known stations)
+s5m,14,86139002,LightGBM (local),DHR (local),0.6354312078894396,0.5252799844700998,1.0,n.s.,Spatial hold-out
+s5m,14,86139002,LightGBM (global),DHR (local),1.4796125125934692,0.13926431228065425,1.0,n.s.,Spatial hold-out
+s5m,14,86139002,CatBoost (global),DHR (local),2.11978957272524,0.03424827194523279,1.0,n.s.,Spatial hold-out
+s5m,14,86139002,Chronos-2 (univariate),DHR (local),3.972727384377499,7.57001160581435e-05,0.006585910097058484,worse,Spatial hold-out
+s5m,14,86139002,Chronos-2 (covariates),DHR (local),1.7330885460118257,0.0833614553702577,1.0,n.s.,Spatial hold-out
+s5m,14,86139002,Chronos-2 (covariates),LightGBM (global),1.0067090325197963,0.31429702457383984,1.0,n.s.,Spatial hold-out

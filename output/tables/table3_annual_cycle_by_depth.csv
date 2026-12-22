@@ -1,0 +1,11 @@
+station,zone,mean_10cm,mean_50cm,amplitude_10cm,amplitude_50cm,damping_ratio,annual_phase_lag_days,damping_depth_m,diffusivity_1e-7_m2s
+Alénya,Mediterranean,17.19,16.82,10.4,8.62,0.829,7.8,2.13,4.53
+Bergheim,Semi-Continental,13.15,12.97,9.35,7.93,0.849,9.5,2.44,5.91
+Champenoux,Semi-Continental,11.64,11.73,8.55,7.08,0.828,11.2,2.11,4.45
+Creysse,Altered Oceanic,14.54,14.33,9.02,7.38,0.818,10.9,2.0,3.96
+Laqueuille,Mountain,9.1,9.24,8.16,6.75,0.827,11.4,2.11,4.42
+Ploudaniel,Oceanic,12.75,12.72,6.03,5.06,0.839,10.8,2.27,5.14
+Saint-Genès-Champanelle,Mountain,10.4,10.1,8.12,6.46,0.795,11.3,1.75,3.03
+Salon-de-Provence,Mediterranean,17.48,16.98,11.96,9.96,0.832,9.1,2.18,4.73
+Versailles,Altered Oceanic,13.2,13.15,8.46,6.81,0.805,10.4,1.85,3.4
+Villenave-d'Ornon,Oceanic,15.9,15.72,9.11,8.02,0.88,6.5,3.13,9.72

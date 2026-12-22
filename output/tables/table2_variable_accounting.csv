@@ -1,0 +1,41 @@
+Variable,Name (English),Unit,variable,role,reason
+DH,DAILY HUMIDITY DURATION,HEURES ET DIXIEMES,dh,Predictor,Candidate meteorological predictor
+GVX,MAJOR WIND DIRECTION,DEGRES,gvx,Excluded,"Direction of maximum wind (circular, not a physical flux)"
+I1N,ACTINOTHERMAL INDEX AT 10 CM,DEGRES CELSIUS,i1n,Excluded,"Unsheltered near-ground air temperature, collinear with tm/tn/tx (r >= 0.95)"
+I1X,ACTINOTHERMAL INDEX AT 10 CM (MAXI),DEGRES CELSIUS,i1x,Excluded,"Unsheltered near-ground air temperature, collinear with tm/tn/tx (r >= 0.95)"
+I5M,TEMPERATURE MOYENNE JOURNALIERE A +50 CM,DEGRES CELSIUS,i5m,Excluded,"Unsheltered near-ground air temperature, collinear with tm/tn/tx (r >= 0.95)"
+I5N,ACTINOTHERMAL INDEX AT 50 CM,DEGRES CELSIUS,i5n,Excluded,"Unsheltered near-ground air temperature, collinear with tm/tn/tx (r >= 0.95)"
+I5X,ACTINOTHERMAL INDEX AT 50 CM (MAXI),DEGRES CELSIUS,i5x,Excluded,"Unsheltered near-ground air temperature, collinear with tm/tn/tx (r >= 0.95)"
+IRRX,INSTANT MAXIMUM RAINFALL INTENSITY,HEURES ET DIXIEMES,irrx,Excluded,"Time-of-occurrence stamp, not a physical quantity (itn/itx used in Section 2.2 only)"
+ITN,INSTANT MINIMUM TEMPERATURE,HEURES ET DIXIEMES,itn,Excluded,"Time-of-occurrence stamp, not a physical quantity (itn/itx used in Section 2.2 only)"
+ITX,INSTANT MAXIMUM TEMPERATURE,HEURES ET DIXIEMES,itx,Excluded,"Time-of-occurrence stamp, not a physical quantity (itn/itx used in Section 2.2 only)"
+IUN,INSTANT MINIMUM HUMIDITY,HEURES ET DIXIEMES,iun,Excluded,"Time-of-occurrence stamp, not a physical quantity (itn/itx used in Section 2.2 only)"
+IUX,INSTANT MAXIMUM HUMIDITY,HEURES ET DIXIEMES,iux,Excluded,"Time-of-occurrence stamp, not a physical quantity (itn/itx used in Section 2.2 only)"
+IVX,INSTANT MAXIMUM WIND,HEURES ET DIXIEMES,ivx,Excluded,"Time-of-occurrence stamp, not a physical quantity (itn/itx used in Section 2.2 only)"
+PAR,PAR RADIATION,JOULES/CM2,par,Excluded,Redundant with rg (Pearson r = 0.97)
+RG,GLOBAL RADIATION,JOULES/CM2,rg,Predictor,Candidate meteorological predictor
+RR,RAINFALL HEIGHT,MILLIMETRES,rr,Predictor,Candidate meteorological predictor
+RRX,MAXIMUM RAINFALL INTENSITY,MILLIMETRES,rrx,Excluded,Derived from rr (maximum rainfall intensity); inherits the 06-06 h window
+S1N,MINIMUM GROUND TEMPERATURE AT -10 CM,DEGRES CELSIUS,s1n,Target component,Used to derive s1m_calc = (s1n + s1x) / 2
+S1X,MAXIMUM GROUND TEMPERATURE AT -10 CM,DEGRES CELSIUS,s1x,Target component,Used to derive s1m_calc = (s1n + s1x) / 2
+S5M,AVERAGE GROUND TEMPERATURE AT -50 CM,DEGRES CELSIUS,s5m,Target,Daily mean soil temperature at -50 cm
+TM,AVERAGE TEMPERATURE,DEGRES CELSIUS,tm,Predictor,Candidate meteorological predictor
+TN,MINIMUM TEMPERATURE,DEGRES CELSIUS,tn,Predictor,Candidate meteorological predictor
+TX,MAXIMUM TEMPERATURE,DEGRES CELSIUS,tx,Predictor,Candidate meteorological predictor
+U4,TIME DURING WHICH: HUMIDITY < 40%,HEURES ET DIXIEMES,u4,Excluded,"Humidity-duration index, redundant with um/un/ux"
+U8,TIME DURING WHICH: HUMIDITY > 80%,HEURES ET DIXIEMES,u8,Excluded,"Humidity-duration index, redundant with um/un/ux"
+U9,TIME DURING WHICH: HUMIDITY > 90%,HEURES ET DIXIEMES,u9,Excluded,"Humidity-duration index, redundant with um/un/ux"
+UM,AVERAGE HUMIDITY,POURCENTAGE,um,Predictor,Candidate meteorological predictor
+UN,MINIMUM HUMIDITY,POURCENTAGE,un,Predictor,Candidate meteorological predictor
+UX,MAXIMUM HUMIDITY,POURCENTAGE,ux,Predictor,Candidate meteorological predictor
+V,AVERAGE WIND SPEED,METRES PAR SECONDE,v,Predictor,Candidate meteorological predictor
+VET,TOTAL WIND EAST DIRECTION,KILOMETRES,vet,Excluded,"Directional decomposition of wind run, redundant with v"
+VNET,TOTAL WIND NORTH EAST DIRECTION,KILOMETRES,vnet,Excluded,"Directional decomposition of wind run, redundant with v"
+VNT,TOTAL WIND NORTH DIRECTION,KILOMETRES,vnt,Excluded,"Directional decomposition of wind run, redundant with v"
+VNWT,TOTAL WIND NORTH WEST DIRECTION,KILOMETRES,vnwt,Excluded,"Directional decomposition of wind run, redundant with v"
+VSET,TOTAL WIND SOUTH EAST DIRECTION,KILOMETRES,vset,Excluded,"Directional decomposition of wind run, redundant with v"
+VST,TOTAL WIND SOUTH DIRECTION,KILOMETRES,vst,Excluded,"Directional decomposition of wind run, redundant with v"
+VSWT,TOTAL WIND SOUTH WEST DIRECTION,KILOMETRES,vswt,Excluded,"Directional decomposition of wind run, redundant with v"
+VWT,TOTAL WIND WEST DIRECTION,KILOMETRES,vwt,Excluded,"Directional decomposition of wind run, redundant with v"
+VX,MAXIMUM WIND SPEED,METRES PAR SECONDE,vx,Predictor,Candidate meteorological predictor
+ETPP,EVAPOTRANSPIRATION PENMAN,MILLIMETRES,etpp,Predictor,Candidate meteorological predictor

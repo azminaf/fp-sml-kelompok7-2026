@@ -5,7 +5,7 @@ Group 7. Supervisor: Novri Suhermi, S.Si., M.Sc.
 
 ## Authors
 - **Evriza Ramadhan Maulana** — [LinkedIn](https://www.linkedin.com/in/evriza-ramadhan-maulana) · [GitHub](https://github.com/Adhonevriza)
-- **Fahriezal Azmi Shidqii Abdillah** — [GitHub](https://github.com/azminaf)
+- **Fahriezal Azmi Shidqii Abdillah** — [LinkedIn](https://www.linkedin.com/in/fahriezalazmi/) · [GitHub](https://github.com/azminaf)
 - **Athallah Rafi Nurdiyanto** — [LinkedIn](https://www.linkedin.com/in/athallah-rafi-nurdiyanto/)
 - **Akbar Kurnia Habibi** — [LinkedIn](https://www.linkedin.com/in/akbar-kurnia-habibi-7aa778338/)
 - **Donni Sondang Siagian Pardosi** — [LinkedIn](https://www.linkedin.com/in/donnisondang/)

@@ -3,8 +3,13 @@
 Final project, Statistical Machine Learning, Department of Statistics, Institut Teknologi Sepuluh Nopember (ITS) Surabaya.
 Group 7. Supervisor: Novri Suhermi, S.Si., M.Sc.
 
-**Authors:** Evriza Ramadhan Maulana, Fahriezal Azmi Shidqii Abdillah, Athallah Rafi Nurdiyanto, Akbar Kurnia Habibi,
-Donni Sondang Siagian Pardosi, Luthfi Adiyatma.
+## Authors
+- **Evriza Ramadhan Maulana** — [LinkedIn](https://www.linkedin.com/in/evriza-ramadhan-maulana) · [GitHub](https://github.com/Adhonevriza)
+- **Fahriezal Azmi Shidqii Abdillah** — [GitHub](https://github.com/azminaf)
+- **Athallah Rafi Nurdiyanto** — [LinkedIn](https://www.linkedin.com/in/athallah-rafi-nurdiyanto/)
+- **Akbar Kurnia Habibi** — [LinkedIn](https://www.linkedin.com/in/akbar-kurnia-habibi-7aa778338/)
+- **Donni Sondang Siagian Pardosi** — [LinkedIn](https://www.linkedin.com/in/donnisondang/)
+- **Luthfi Adiyatma** — [LinkedIn](https://www.linkedin.com/in/luthfiadiyatma/)
 
 ## What this repository contains
 Code, data and outputs of a study that forecasts daily soil temperature at 10 cm and 50 cm depth, 1, 7 and 14 days ahead,
@@ -38,7 +43,7 @@ requirements.txt, REPRODUCE.md   environment and reproduction steps
 Random seed: 42. The test period (2023-2025) is opened once, in Chapter VII.
 
 ## Data
-INRAE AgroClim network, Recherche Data Gouv, doi:10.57745/BQ0BWB (Version 4), Etalab Open Licence 2.0.
+INRAE AgroClim network, Recherche Data Gouv, [doi:10.57745/BQ0BWB](https://doi.org/10.57745/BQ0BWB) (Version 4), Etalab Open Licence 2.0.
 Please cite the dataset when reusing the data.
 
 ## Use of generative AI

@@ -1,6 +1,7 @@
 # Spatio-Temporal Daily Soil Temperature Forecasting Across French Climatic Regimes
 
 Final project, Statistical Machine Learning, Department of Statistics, Institut Teknologi Sepuluh Nopember (ITS) Surabaya.
+
 Group 7. Supervisor: [Novri Suhermi, S.Si., M.Sc.](https://www.linkedin.com/in/novri-suhermi/)
 
 ## Authors

@@ -43,7 +43,7 @@ requirements.txt, REPRODUCE.md   environment and reproduction steps
 Random seed: 42. The test period (2023-2025) is opened once, in Chapter VII.
 
 ## Data
-INRAE AgroClim network, Recherche Data Gouv, [doi:10.57745/BQ0BWB](https://doi.org/10.57745/BQ0BWB) (Version 4), Etalab Open Licence 2.0.
+INRAE AgroClim network, Recherche Data Gouv, [DOI](https://doi.org/10.57745/BQ0BWB) (Version 4), Etalab Open Licence 2.0.
 Please cite the dataset when reusing the data.
 
 ## Use of generative AI
